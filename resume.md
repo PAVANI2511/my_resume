@@ -5,7 +5,7 @@ Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh | +91 9052983757 | pavanisandr
 [Portfolio](https://pavanisandra.netlify.app/) | [GitHub](https://github.com/PAVANI2511) | [LinkedIn](https://www.linkedin.com/in/pavani-sandra-8360522bb)
 
 ## Professional Summary
-Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB. Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous learning, with a passion for building secure, user-centric software solutions.
+Detail-oriented Software Engineer and Python Full Stack Developer with hands-on experience building scalable, responsive web applications using React, Django, and modern database systems. Passionate about developing scalable software solutions, artificial intelligence, and machine learning, with strong problem-solving and collaborative development skills.
 
 ## Technical Skills
 - **Programming Languages**: Python, JavaScript (ES6+), C, SQL
@@ -68,14 +68,6 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 - Developed and evaluated a Logistic Regression model for fraud detection on highly imbalanced transaction data.
 - Visualized model evaluation metrics (ROC-AUC curve, confusion matrix) utilizing Matplotlib to facilitate stakeholder presentation.
 - GitHub: [https://github.com/PAVANI2511/FraudDetection](https://github.com/PAVANI2511/FraudDetection)
-
-## Training
-
-### Python Employability Enhancement Program | HCLTech GUVI
-Successfully completed an industry-oriented employability enhancement program focused on Python programming, problem-solving, object-oriented programming, and software development fundamentals through hands-on coding exercises.
-
-### Python Full Stack Development Training | Ethnotech Academy
-Completed comprehensive training in Python Full Stack Development covering HTML5, CSS3, JavaScript, React.js, Django, REST APIs, MySQL, MongoDB, and full-stack web application development through practical projects.
 
 ## Certifications
 - **Web Development Fundamentals**: Issued by IBM Skills Build.

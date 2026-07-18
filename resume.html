@@ -269,8 +269,7 @@
         @media print {
             @page {
                 size: A4;
-                margin: 0.5in;
-                /* Margins: 0.5" */
+                margin: 0.5in; /* Margins: 0.5" */
             }
 
             body {
@@ -278,6 +277,7 @@
                 color: #000000;
                 padding: 0;
                 margin: 0;
+                line-height: 1.05; /* Slightly compact line spacing in print */
             }
 
             .container {
@@ -289,20 +289,62 @@
 
             header {
                 border-bottom: 1px solid #000000;
-                padding-bottom: 4pt;
-                margin-bottom: 6pt;
+                padding-bottom: 2pt;
+                margin-bottom: 4pt;
+            }
+
+            h1 {
+                margin-bottom: 1pt;
+            }
+
+            .subtitle {
+                margin-bottom: 1.5pt;
+            }
+
+            .contact-info {
+                margin-top: 2pt;
+                gap: 2pt;
             }
 
             section {
-                margin-bottom: 6pt;
+                margin-bottom: 3.5pt; /* Compact section margins */
+            }
+
+            h2 {
+                margin-top: 3pt;
+                margin-bottom: 2pt;
+                padding-bottom: 0.5pt;
+            }
+
+            .skills-list li {
+                margin-bottom: 1pt;
             }
 
             .item {
-                margin-bottom: 4pt;
+                margin-bottom: 2.5pt; /* Compressed timeline item spacing */
                 page-break-inside: avoid;
             }
+
+            .item-header {
+                margin-bottom: 0.5pt;
+            }
+
+            .item-tech {
+                margin-bottom: 0.5pt;
+            }
+
+            .item-bullets li {
+                margin-bottom: 1pt; /* Compact list spacing */
+            }
+
+            .simple-list li {
+                margin-bottom: 1pt;
+            }
+
+            .repo-link-container {
+                margin-top: 0.5pt;
+            }
         }
-    </style>
     </style>
 </head>
 
@@ -333,10 +375,7 @@
         <section>
             <h2>Professional Summary</h2>
             <p class="summary-text">
-                Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and
-                developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB.
-                Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous
-                learning, with a passion for building secure, user-centric software solutions.
+                Detail-oriented Software Engineer and Python Full Stack Developer with hands-on experience building scalable, responsive web applications using React, Django, and modern database systems. Passionate about developing scalable software solutions, artificial intelligence, and machine learning, with strong problem-solving and collaborative development skills.
             </p>
         </section>
 
@@ -491,34 +530,6 @@
             </div>
         </section>
 
-        <!-- Training -->
-        <section>
-            <h2>Training</h2>
-
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">Python Employability Enhancement Program</span>
-                    <span class="item-meta">HCLTech GUVI</span>
-                </div>
-                <ul class="item-bullets">
-                    <li>Successfully completed an industry-oriented employability enhancement program focused on Python
-                        programming, problem-solving, object-oriented programming, and software development fundamentals
-                        through hands-on coding exercises.</li>
-                </ul>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">Python Full Stack Development Training</span>
-                    <span class="item-meta">Ethnotech Academy</span>
-                </div>
-                <ul class="item-bullets">
-                    <li>Completed comprehensive training in Python Full Stack Development covering HTML5, CSS3,
-                        JavaScript, React.js, Django, REST APIs, MySQL, MongoDB, and full-stack web application
-                        development through practical projects.</li>
-                </ul>
-            </div>
-        </section>
 
         <!-- Certifications -->
         <section>
