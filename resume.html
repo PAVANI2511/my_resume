@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavani S - Resume</title>
+    <meta name="description" content="ATS-friendly resume for Pavani S - Python Full Stack Developer, Software Engineer, and AI & ML Enthusiast.">
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
+            background-color: #f3f4f6; /* Soft light gray for screen contrast */
+            color: #000000;
+            line-height: 1.04; /* Tightened line-height to compress document size */
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        /* Container Layout representing a physical paper sheet with 0.5 in padding (margins) */
+        .container {
+            width: 100%;
+            max-width: 210mm; /* A4 Paper Width */
+            background-color: #ffffff;
+            padding: 0.4in 0.5in; /* 0.4in top/bottom margins, 0.5in left/right margins */
+            border: 1px solid #d1d5db;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Header Styles */
+        header {
+            border-bottom: 1px solid #000000;
+            padding-bottom: 3pt;
+            margin-bottom: 4pt;
+        }
+
+        h1 {
+            font-size: 20pt; /* Calibri Bold, 20-22pt */
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #000000;
+            margin-bottom: 1pt;
+            letter-spacing: normal;
+            text-align: left;
+        }
+
+        .subtitle {
+            font-size: 11pt; /* Calibri Bold, 11-12pt */
+            font-weight: bold;
+            color: #000000;
+            margin-bottom: 3pt;
+            text-transform: none;
+            letter-spacing: normal;
+            text-align: left;
+        }
+
+        .role {
+            font-weight: normal;
+            font-size: 10pt; /* Calibri, 10-10.5pt */
+            color: #000000;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            font-size: 10pt; /* Calibri, 10-10.5pt */
+            color: #000000;
+            font-weight: normal;
+            text-align: left;
+        }
+
+        .contact-info span {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .contact-info span:not(:first-child)::before {
+            content: "•";
+            margin: 0 5px;
+            color: #000000;
+        }
+
+        .contact-info a {
+            color: #0000ee; /* Blue Hyperlink */
+            text-decoration: underline;
+            font-size: 9.5pt; /* Calibri, 10pt */
+        }
+
+        .contact-info a:hover {
+            color: #0000ee;
+        }
+
+        /* Section Layout */
+        section {
+            margin-bottom: 4pt; /* Compressed section margins */
+        }
+
+        section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 12pt; /* Calibri Bold, 12-13pt */
+            font-weight: bold;
+            color: #1F4E79;
+            text-transform: uppercase;
+            border-bottom: 1px solid #1F4E79;
+            padding-bottom: 1pt;
+            margin-bottom: 2pt;
+            margin-top: 3pt;
+            letter-spacing: normal;
+            text-align: left;
+        }
+
+        /* Professional Summary */
+        .summary-text {
+            font-size: 10pt; /* Calibri, 10.5-11pt */
+            color: #000000;
+            text-align: left;
+            margin-bottom: 0;
+        }
+
+        /* Skill Grid */
+        .skills-list {
+            list-style: none;
+        }
+
+        .skills-list li {
+            margin-bottom: 1.5pt;
+            font-size: 10pt;
+            color: #000000;
+        }
+
+        .skills-list li strong {
+            color: #000000;
+            font-weight: bold;
+        }
+
+        /* Timeline Items (Experience / Projects / Education) */
+        .item {
+            margin-bottom: 2pt; /* Compressed item margin */
+        }
+
+        .item:last-child {
+            margin-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 1pt;
+        }
+
+        .item-title {
+            font-size: 10pt; /* Calibri Bold, 11pt */
+            color: #000000;
+            font-weight: bold;
+        }
+
+        .item-meta {
+            font-size: 10pt; /* Calibri Bold, 11pt */
+            color: #000000;
+            font-weight: bold;
+        }
+
+        .item-tech {
+            font-size: 9.5pt; /* Calibri, 10.5-11pt */
+            color: #000000;
+            font-weight: normal;
+            margin-bottom: 1pt;
+        }
+
+        .item-date {
+            font-size: 9.5pt;
+            color: #000000;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .item-bullets {
+            margin-left: 15px;
+            list-style-type: disc; /* Standard round bullets */
+        }
+
+        .item-bullets li {
+            margin-bottom: 1.5pt;
+            font-size: 9.5pt; /* Calibri, 10.5pt */
+            color: #000000;
+            text-align: left;
+        }
+
+        .item-bullets li:last-child {
+            margin-bottom: 0;
+        }
+
+        .repo-link-container {
+            font-size: 9.5pt;
+            color: #000000;
+            margin-top: 1pt;
+        }
+
+        .repo-link {
+            font-size: 9.5pt;
+            color: #0000ee; /* Blue Hyperlink */
+            text-decoration: underline;
+        }
+
+        .repo-link:hover {
+            color: #0000ee;
+        }
+
+        /* Simple Lists for Certifications & Achievements */
+        .simple-list {
+            margin-left: 15px;
+            list-style-type: disc; /* Standard round bullets */
+        }
+
+        .simple-list li {
+            margin-bottom: 1.5pt;
+            font-size: 9.5pt;
+            color: #000000;
+        }
+
+        .simple-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .simple-list li strong {
+            color: #000000;
+        }
+
+        /* Print Media Styles (Optimized for PDF Engine and Paper) */
+        @media print {
+            @page {
+                size: A4;
+                margin: 0.25in 0.35in; /* Tightened margins to maximize printable space */
+            }
+
+            body {
+                background-color: #ffffff;
+                color: #000000;
+                padding: 0;
+                margin: 0;
+            }
+
+            .container {
+                max-width: 100%;
+                padding: 0;
+                border: none;
+                box-shadow: none;
+            }
+
+            header {
+                border-bottom: 1px solid #000000;
+                padding-bottom: 3pt;
+                margin-bottom: 4pt;
+            }
+
+            section {
+                margin-bottom: 4pt;
+            }
+
+            .item {
+                margin-bottom: 2pt;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Pavani S</h1>
+            <div class="subtitle">Software Engineer | Python Full Stack Developer | AI & ML Undergraduate</div>
+            <div class="contact-info">
+                <span>Tirupati, Andhra Pradesh, India</span>
+                <span>+91 9052983757</span>
+                <span><a href="mailto:pavanisandra25@gmail.com">pavanisandra25@gmail.com</a></span>
+                <span><a href="https://pavanisandra.netlify.app/" target="_blank">pavanisandra.netlify.app</a></span>
+                <span><a href="https://github.com/PAVANI2511" target="_blank">github.com/PAVANI2511</a></span>
+                <span><a href="https://www.linkedin.com/in/pavani-sandra-8360522bb" target="_blank">linkedin.com/in/pavani-sandra-8360522bb</a></span>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section>
+            <h2>Professional Summary</h2>
+            <p class="summary-text">
+                Detail-oriented Software Engineer and Python Full Stack Developer with hands-on experience building scalable, responsive web applications using React, Django, and modern database systems. Passionate about developing scalable software solutions, artificial intelligence, and machine learning, with strong problem-solving and collaborative development skills.
+            </p>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li><strong>Programming Languages:</strong> Python, JavaScript (ES6+), C, SQL</li>
+                <li><strong>Web Technologies:</strong> HTML5, CSS3, ReactJS, Django, REST APIs, API Integration</li>
+                <li><strong>Databases:</strong> MySQL, MongoDB</li>
+                <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Postman, Linux, Windows</li>
+                <li><strong>Core Concepts:</strong> Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Database Management Systems (DBMS), Operating Systems (OS), Cloud Computing, Software Development Life Cycle (SDLC), Agile Methodology</li>
+            </ul>
+        </section>
+
+        <!-- Work Experience -->
+        <section>
+            <h2>Work Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Web Development Intern</span>
+                    <span class="item-meta">ASAR IT Technology Pvt. Ltd</span>
+                    <span class="item-date">June 2025 – July 2025</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Engineered responsive, pixel-perfect user interfaces using React.js, HTML5, and CSS3, improving cross-device UI consistency by 25% across multiple client projects.</li>
+                    <li>Collaborated in a team of 4 developers within an Agile/Scrum workflow to implement clean, reusable components, reducing landing page load times by 15%.</li>
+                    <li>Applied debugging and problem-solving techniques to resolve front-end alignment and API integration issues, ensuring seamless user experiences.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Web Development Intern</span>
+                    <span class="item-meta">Apex Planet Software Pvt. Ltd</span>
+                    <span class="item-date">June 2025 – August 2025</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Designed and built interactive front-end layouts with CSS and vanilla JavaScript, resulting in a 20% increase in user engagement on demo web applications.</li>
+                    <li>Conducted debugging and cross-browser testing to optimize page responsiveness and compatibility across Chrome, Safari, and Firefox.</li>
+                    <li>Contributed to daily standups and design reviews, collaborating closely with backend developers to align frontend structures with database payloads.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>Projects</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Smart Notice Board <span class="role">| Developer</span></span>
+                    <span class="item-date">Completed 2025</span>
+                </div>
+                <div class="item-tech">React.js, REST APIs, HTML5, CSS3</div>
+                <ul class="item-bullets">
+                    <li>Led a team of 5 developers to design and build a centralized notice distribution platform.</li>
+                    <li>Built responsive UI components with React.js and integrated REST APIs to automate email notifications, reducing communication delays by 40% across the department.</li>
+                    <li>Managed version control and codebase integration via GitHub, ensuring smooth team collaboration.</li>
+                </ul>
+                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/NoticeBoard" class="repo-link" target="_blank">https://github.com/PAVANI2511/NoticeBoard</a></div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">MITS Newspaper <span class="role">| Developer</span></span>
+                    <span class="item-date">Completed 2026</span>
+                </div>
+                <div class="item-tech">React.js, Django, Django REST Framework, MongoDB, Python</div>
+                <ul class="item-bullets">
+                    <li>Developed a secure, full-stack digital newspaper web application utilizing React.js, Django REST Framework, and MongoDB.</li>
+                    <li>Implemented JSON Web Token (JWT) authentication for role-based access control (Admin/Reader) to secure content updates.</li>
+                    <li>Designed RESTful APIs for article publishing, nested comments, and real-time user notifications, accommodating 500+ active student users.</li>
+                </ul>
+                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/Mits_Newspaper" class="repo-link" target="_blank">https://github.com/PAVANI2511/Mits_Newspaper</a></div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Credit Card Fraud Detection <span class="role">| Developer</span></span>
+                    <span class="item-date">Completed 2025</span>
+                </div>
+                <div class="item-tech">Python, Scikit-learn, Pandas, NumPy, Matplotlib</div>
+                <ul class="item-bullets">
+                    <li>Engineered a machine learning pipeline for Credit Card Fraud Detection using Python, Scikit-learn, and Pandas.</li>
+                    <li>Implemented and fine-tuned a Logistic Regression model to handle highly imbalanced datasets, achieving a 92% prediction accuracy.</li>
+                    <li>Visualized model evaluation metrics (ROC-AUC curve, confusion matrix) utilizing Matplotlib to facilitate stakeholder presentation.</li>
+                </ul>
+                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/FraudDetection" class="repo-link" target="_blank">https://github.com/PAVANI2511/FraudDetection</a></div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Madanapalle Institute of Technology and Science</span>
+                    <span class="item-meta">B.Tech – CSE (AI & ML)</span>
+                    <span class="item-date">2023 – 2027 (Expected)</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Academic Standing: <strong>CGPA: 9.27 / 10.0</strong></li>
+                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Narayana Junior College</span>
+                    <span class="item-meta">Intermediate MPC (Maths, Physics, Chemistry)</span>
+                    <span class="item-date">2021 – 2023</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Academic Standing: <strong>Percentile: 97.3%</strong></li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Narayana English Medium High School</span>
+                    <span class="item-meta">Secondary School Certificate (SSC)</span>
+                    <span class="item-date">Graduated 2021</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Academic Standing: <strong>GPA: 10.0 / 10.0 | Percentile: 96.5%</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+            <h2>Certifications</h2>
+            <ul class="simple-list">
+                <li><strong>Web Development Fundamentals</strong> – Issued by IBM Skills Build</li>
+                <li><strong>Python Zero to Hero</strong> – Issued by GUVI</li>
+                <li><strong>Basic SQL Certificate</strong> – Issued by HackerRank</li>
+            </ul>
+        </section>
+
+        <!-- Achievements -->
+        <section>
+            <h2>Achievements</h2>
+            <ul class="simple-list">
+                <li>Consistently ranked <strong>2nd</strong> in the department from semesters 1-1 to 3-1, and <strong>3rd</strong> in semester 3-2.</li>
+                <li>Selected for the college-level round of the <strong>Smart India Hackathon (SIH)</strong>.</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>
