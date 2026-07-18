@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pavani S - Resume</title>
-    <meta name="description" content="ATS-friendly resume for Pavani S - Python Full Stack Developer, Software Engineer, and AI & ML Enthusiast.">
+    <meta name="description"
+        content="ATS-friendly resume for Pavani S - Python Full Stack Developer, Software Engineer, and AI & ML Enthusiast.">
     <style>
         /* CSS Reset and Base Styles */
         * {
@@ -15,10 +17,12 @@
 
         body {
             font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
-            background-color: #f3f4f6; /* Soft light gray for screen contrast */
+            background-color: #f3f4f6;
+            /* Soft light gray for screen contrast */
             color: #000000;
-            line-height: 1.04; /* Tightened line-height to compress document size */
-            padding: 15px;
+            line-height: 1.08;
+            /* Line Spacing: 1.08 */
+            padding: 20px;
             display: flex;
             justify-content: center;
             align-items: flex-start;
@@ -27,9 +31,11 @@
         /* Container Layout representing a physical paper sheet with 0.5 in padding (margins) */
         .container {
             width: 100%;
-            max-width: 210mm; /* A4 Paper Width */
+            max-width: 210mm;
+            /* A4 Paper Width */
             background-color: #ffffff;
-            padding: 0.4in 0.5in; /* 0.4in top/bottom margins, 0.5in left/right margins */
+            padding: 0.5in;
+            /* 0.5 inch margins on all sides */
             border: 1px solid #d1d5db;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
         }
@@ -37,22 +43,24 @@
         /* Header Styles */
         header {
             border-bottom: 1px solid #000000;
-            padding-bottom: 3pt;
-            margin-bottom: 4pt;
+            padding-bottom: 4pt;
+            margin-bottom: 6pt;
         }
 
         h1 {
-            font-size: 20pt; /* Calibri Bold, 20-22pt */
+            font-size: 22pt;
+            /* Name: 22 pt, Bold */
             font-weight: bold;
             text-transform: uppercase;
             color: #000000;
-            margin-bottom: 1pt;
+            margin-bottom: 2pt;
             letter-spacing: normal;
             text-align: left;
         }
 
         .subtitle {
-            font-size: 11pt; /* Calibri Bold, 11-12pt */
+            font-size: 11pt;
+            /* Subtitle */
             font-weight: bold;
             color: #000000;
             margin-bottom: 3pt;
@@ -63,35 +71,44 @@
 
         .role {
             font-weight: normal;
-            font-size: 10pt; /* Calibri, 10-10.5pt */
+            font-size: 10.5pt;
             color: #000000;
         }
 
         .contact-info {
             display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            font-size: 10pt; /* Calibri, 10-10.5pt */
+            flex-direction: column;
+            gap: 3pt;
+            font-size: 10.5pt;
+            /* Body/Contact: 10.5 pt */
             color: #000000;
             font-weight: normal;
             text-align: left;
+            margin-top: 3pt;
         }
 
-        .contact-info span {
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .contact-row span {
             display: inline-flex;
             align-items: center;
         }
 
-        .contact-info span:not(:first-child)::before {
+        .contact-row span:not(:first-child)::before {
             content: "•";
-            margin: 0 5px;
+            margin: 0 10px;
             color: #000000;
         }
 
         .contact-info a {
-            color: #0000ee; /* Blue Hyperlink */
+            color: #0000ee;
             text-decoration: underline;
-            font-size: 9.5pt; /* Calibri, 10pt */
+            font-size: 10.5pt;
+            /* Hyperlinks: 10.5 pt */
         }
 
         .contact-info a:hover {
@@ -100,7 +117,8 @@
 
         /* Section Layout */
         section {
-            margin-bottom: 4pt; /* Compressed section margins */
+            margin-bottom: 6pt;
+            /* Standard 6pt spacing after sections */
         }
 
         section:last-of-type {
@@ -108,21 +126,24 @@
         }
 
         h2 {
-            font-size: 12pt; /* Calibri Bold, 12-13pt */
+            font-size: 12pt;
+            /* Headings: 12 pt, Bold */
             font-weight: bold;
             color: #1F4E79;
+            /* Dark Navy Blue */
             text-transform: uppercase;
             border-bottom: 1px solid #1F4E79;
             padding-bottom: 1pt;
-            margin-bottom: 2pt;
-            margin-top: 3pt;
+            margin-bottom: 3pt;
+            margin-top: 5pt;
             letter-spacing: normal;
             text-align: left;
         }
 
         /* Professional Summary */
         .summary-text {
-            font-size: 10pt; /* Calibri, 10.5-11pt */
+            font-size: 10.5pt;
+            /* Body: 10.5 pt */
             color: #000000;
             text-align: left;
             margin-bottom: 0;
@@ -134,8 +155,9 @@
         }
 
         .skills-list li {
-            margin-bottom: 1.5pt;
-            font-size: 10pt;
+            margin-bottom: 2pt;
+            font-size: 10.5pt;
+            /* Body: 10.5 pt */
             color: #000000;
         }
 
@@ -144,9 +166,10 @@
             font-weight: bold;
         }
 
-        /* Timeline Items (Experience / Projects / Education) */
+        /* Timeline Items (Experience / Projects / Education / Training) */
         .item {
-            margin-bottom: 2pt; /* Compressed item margin */
+            margin-bottom: 4pt;
+            /* Normal item margin */
         }
 
         .item:last-child {
@@ -161,26 +184,28 @@
         }
 
         .item-title {
-            font-size: 10pt; /* Calibri Bold, 11pt */
+            font-size: 10.5pt;
+            /* Body: 10.5 pt */
             color: #000000;
             font-weight: bold;
         }
 
         .item-meta {
-            font-size: 10pt; /* Calibri Bold, 11pt */
+            font-size: 10.5pt;
+            /* Body: 10.5 pt */
             color: #000000;
             font-weight: bold;
         }
 
         .item-tech {
-            font-size: 9.5pt; /* Calibri, 10.5-11pt */
+            font-size: 10pt;
             color: #000000;
             font-weight: normal;
             margin-bottom: 1pt;
         }
 
         .item-date {
-            font-size: 9.5pt;
+            font-size: 10pt;
             color: #000000;
             font-weight: normal;
             font-style: italic;
@@ -188,12 +213,13 @@
 
         .item-bullets {
             margin-left: 15px;
-            list-style-type: disc; /* Standard round bullets */
+            list-style-type: disc;
         }
 
         .item-bullets li {
-            margin-bottom: 1.5pt;
-            font-size: 9.5pt; /* Calibri, 10.5pt */
+            margin-bottom: 2pt;
+            font-size: 10.5pt;
+            /* Body: 10.5 pt */
             color: #000000;
             text-align: left;
         }
@@ -203,14 +229,14 @@
         }
 
         .repo-link-container {
-            font-size: 9.5pt;
+            font-size: 10pt;
             color: #000000;
             margin-top: 1pt;
         }
 
         .repo-link {
-            font-size: 9.5pt;
-            color: #0000ee; /* Blue Hyperlink */
+            font-size: 10pt;
+            color: #0000ee;
             text-decoration: underline;
         }
 
@@ -221,12 +247,13 @@
         /* Simple Lists for Certifications & Achievements */
         .simple-list {
             margin-left: 15px;
-            list-style-type: disc; /* Standard round bullets */
+            list-style-type: disc;
         }
 
         .simple-list li {
-            margin-bottom: 1.5pt;
-            font-size: 9.5pt;
+            margin-bottom: 2pt;
+            font-size: 10.5pt;
+            /* Body: 10.5 pt */
             color: #000000;
         }
 
@@ -242,7 +269,8 @@
         @media print {
             @page {
                 size: A4;
-                margin: 0.25in 0.35in; /* Tightened margins to maximize printable space */
+                margin: 0.5in;
+                /* Margins: 0.5" */
             }
 
             body {
@@ -261,21 +289,23 @@
 
             header {
                 border-bottom: 1px solid #000000;
-                padding-bottom: 3pt;
-                margin-bottom: 4pt;
+                padding-bottom: 4pt;
+                margin-bottom: 6pt;
             }
 
             section {
-                margin-bottom: 4pt;
+                margin-bottom: 6pt;
             }
 
             .item {
-                margin-bottom: 2pt;
+                margin-bottom: 4pt;
                 page-break-inside: avoid;
             }
         }
     </style>
+    </style>
 </head>
+
 <body>
 
     <div class="container">
@@ -284,12 +314,18 @@
             <h1>Pavani S</h1>
             <div class="subtitle">Software Engineer | Python Full Stack Developer | AI & ML Undergraduate</div>
             <div class="contact-info">
-                <span>Tirupati, Andhra Pradesh, India</span>
-                <span>+91 9052983757</span>
-                <span><a href="mailto:pavanisandra25@gmail.com">pavanisandra25@gmail.com</a></span>
-                <span><a href="https://pavanisandra.netlify.app/" target="_blank">pavanisandra.netlify.app</a></span>
-                <span><a href="https://github.com/PAVANI2511" target="_blank">github.com/PAVANI2511</a></span>
-                <span><a href="https://www.linkedin.com/in/pavani-sandra-8360522bb" target="_blank">linkedin.com/in/pavani-sandra-8360522bb</a></span>
+                <div class="contact-row">
+                    <span>Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh</span>
+                    <span>+91 9052983757</span>
+                    <span><a href="mailto:pavanisandra25@gmail.com">pavanisandra25@gmail.com</a></span>
+                </div>
+                <div class="contact-row">
+                    <span><a href="https://pavanisandra.netlify.app/"
+                            target="_blank">pavanisandra.netlify.app</a></span>
+                    <span><a href="https://github.com/PAVANI2511" target="_blank">github.com/PAVANI2511</a></span>
+                    <span><a href="https://www.linkedin.com/in/pavani-sandra-8360522bb"
+                            target="_blank">linkedin.com/in/pavani-sandra-8360522bb</a></span>
+                </div>
             </div>
         </header>
 
@@ -297,7 +333,10 @@
         <section>
             <h2>Professional Summary</h2>
             <p class="summary-text">
-                Detail-oriented Software Engineer and Python Full Stack Developer with hands-on experience building scalable, responsive web applications using React, Django, and modern database systems. Passionate about developing scalable software solutions, artificial intelligence, and machine learning, with strong problem-solving and collaborative development skills.
+                Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and
+                developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB.
+                Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous
+                learning, with a passion for building secure, user-centric software solutions.
             </p>
         </section>
 
@@ -306,89 +345,15 @@
             <h2>Technical Skills</h2>
             <ul class="skills-list">
                 <li><strong>Programming Languages:</strong> Python, JavaScript (ES6+), C, SQL</li>
-                <li><strong>Web Technologies:</strong> HTML5, CSS3, ReactJS, Django, REST APIs, API Integration</li>
+                <li><strong>Frontend Technologies:</strong> HTML5, CSS3, React.js</li>
+                <li><strong>Backend Technologies:</strong> Django, REST APIs, API Integration</li>
                 <li><strong>Databases:</strong> MySQL, MongoDB</li>
-                <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Postman, Linux, Windows</li>
-                <li><strong>Core Concepts:</strong> Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Database Management Systems (DBMS), Operating Systems (OS), Cloud Computing, Software Development Life Cycle (SDLC), Agile Methodology</li>
+                <li><strong>Tools & Platforms:</strong> Git, GitHub, Version Control, VS Code, Postman, Linux, Windows
+                </li>
+                <li><strong>Core Concepts:</strong> Data Structures & Algorithms (DSA), Object-Oriented Programming
+                    (OOP), Database Management Systems (DBMS), Operating Systems (OS), Cloud Computing, Software
+                    Development Life Cycle (SDLC), Agile Development</li>
             </ul>
-        </section>
-
-        <!-- Work Experience -->
-        <section>
-            <h2>Work Experience</h2>
-            
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">Web Development Intern</span>
-                    <span class="item-meta">ASAR IT Technology Pvt. Ltd</span>
-                    <span class="item-date">June 2025 – July 2025</span>
-                </div>
-                <ul class="item-bullets">
-                    <li>Engineered responsive, pixel-perfect user interfaces using React.js, HTML5, and CSS3, improving cross-device UI consistency by 25% across multiple client projects.</li>
-                    <li>Collaborated in a team of 4 developers within an Agile/Scrum workflow to implement clean, reusable components, reducing landing page load times by 15%.</li>
-                    <li>Applied debugging and problem-solving techniques to resolve front-end alignment and API integration issues, ensuring seamless user experiences.</li>
-                </ul>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">Web Development Intern</span>
-                    <span class="item-meta">Apex Planet Software Pvt. Ltd</span>
-                    <span class="item-date">June 2025 – August 2025</span>
-                </div>
-                <ul class="item-bullets">
-                    <li>Designed and built interactive front-end layouts with CSS and vanilla JavaScript, resulting in a 20% increase in user engagement on demo web applications.</li>
-                    <li>Conducted debugging and cross-browser testing to optimize page responsiveness and compatibility across Chrome, Safari, and Firefox.</li>
-                    <li>Contributed to daily standups and design reviews, collaborating closely with backend developers to align frontend structures with database payloads.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Projects -->
-        <section>
-            <h2>Projects</h2>
-            
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">Smart Notice Board <span class="role">| Developer</span></span>
-                    <span class="item-date">Completed 2025</span>
-                </div>
-                <div class="item-tech">React.js, REST APIs, HTML5, CSS3</div>
-                <ul class="item-bullets">
-                    <li>Led a team of 5 developers to design and build a centralized notice distribution platform.</li>
-                    <li>Built responsive UI components with React.js and integrated REST APIs to automate email notifications, reducing communication delays by 40% across the department.</li>
-                    <li>Managed version control and codebase integration via GitHub, ensuring smooth team collaboration.</li>
-                </ul>
-                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/NoticeBoard" class="repo-link" target="_blank">https://github.com/PAVANI2511/NoticeBoard</a></div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">MITS Newspaper <span class="role">| Developer</span></span>
-                    <span class="item-date">Completed 2026</span>
-                </div>
-                <div class="item-tech">React.js, Django, Django REST Framework, MongoDB, Python</div>
-                <ul class="item-bullets">
-                    <li>Developed a secure, full-stack digital newspaper web application utilizing React.js, Django REST Framework, and MongoDB.</li>
-                    <li>Implemented JSON Web Token (JWT) authentication for role-based access control (Admin/Reader) to secure content updates.</li>
-                    <li>Designed RESTful APIs for article publishing, nested comments, and real-time user notifications, accommodating 500+ active student users.</li>
-                </ul>
-                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/Mits_Newspaper" class="repo-link" target="_blank">https://github.com/PAVANI2511/Mits_Newspaper</a></div>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-title">Credit Card Fraud Detection <span class="role">| Developer</span></span>
-                    <span class="item-date">Completed 2025</span>
-                </div>
-                <div class="item-tech">Python, Scikit-learn, Pandas, NumPy, Matplotlib</div>
-                <ul class="item-bullets">
-                    <li>Engineered a machine learning pipeline for Credit Card Fraud Detection using Python, Scikit-learn, and Pandas.</li>
-                    <li>Implemented and fine-tuned a Logistic Regression model to handle highly imbalanced datasets, achieving a 92% prediction accuracy.</li>
-                    <li>Visualized model evaluation metrics (ROC-AUC curve, confusion matrix) utilizing Matplotlib to facilitate stakeholder presentation.</li>
-                </ul>
-                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/FraudDetection" class="repo-link" target="_blank">https://github.com/PAVANI2511/FraudDetection</a></div>
-            </div>
         </section>
 
         <!-- Education -->
@@ -403,7 +368,8 @@
                 </div>
                 <ul class="item-bullets">
                     <li>Academic Standing: <strong>CGPA: 9.27 / 10.0</strong></li>
-                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems.</li>
+                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database
+                        Management Systems.</li>
                 </ul>
             </div>
 
@@ -425,7 +391,131 @@
                     <span class="item-date">Graduated 2021</span>
                 </div>
                 <ul class="item-bullets">
-                    <li>Academic Standing: <strong>GPA: 10.0 / 10.0 | Percentile: 96.5%</strong></li>
+                    <li>Academic Standing: <strong>Percentile: 96.5%</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Work Experience -->
+        <section>
+            <h2>Work Experience</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Web Development Intern</span>
+                    <span class="item-meta">ASAR IT Technology Pvt. Ltd</span>
+                    <span class="item-date">June 2025 – July 2025</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Engineered responsive, pixel-perfect user interfaces using React.js, HTML5, and CSS3, ensuring a
+                        consistent user experience across mobile, tablet, and desktop devices.</li>
+                    <li>Collaborated in a team of 4 developers to build clean, reusable React.js components and
+                        troubleshoot frontend/backend performance issues.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Web Development Intern</span>
+                    <span class="item-meta">Apex Planet Software Pvt. Ltd</span>
+                    <span class="item-date">June 2025 – August 2025</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Developed responsive web applications using HTML5, CSS3, and JavaScript, building interactive
+                        UIs through DOM manipulation and event handling.</li>
+                    <li>Troubleshot frontend issues and performed cross-browser testing to improve application
+                        compatibility and ensure timely project delivery.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>Projects</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Smart Notice Board <span class="role">| Developer</span></span>
+                    <span class="item-date">Completed 2025</span>
+                </div>
+                <div class="item-tech">React.js, HTML5, CSS3, Django, REST APIs, Postman</div>
+                <ul class="item-bullets">
+                    <li>Developed responsive and user-friendly frontend interfaces using React.js, HTML5, and CSS3 for
+                        students, faculty, and administrators.</li>
+                    <li>Integrated REST APIs with the frontend to enable real-time notice display and seamless data
+                        communication.</li>
+                    <li>Performed API testing and validation using Postman to verify endpoint functionality and ensure
+                        reliable frontend integration.</li>
+                    <li>Collaborated with the backend by consuming REST APIs and handling API responses to deliver a
+                        smooth user experience.</li>
+                </ul>
+                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/NoticeBoard"
+                        class="repo-link" target="_blank">https://github.com/PAVANI2511/NoticeBoard</a></div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">MITS Newspaper <span class="role">| Developer</span></span>
+                    <span class="item-date">Completed 2026</span>
+                </div>
+                <div class="item-tech">React.js, Django, MongoDB, Python</div>
+                <ul class="item-bullets">
+                    <li>Developed a secure, full-stack digital newspaper web application utilizing React.js, Django, and
+                        MongoDB. Participated in software design, REST API development, code reviews, and
+                        backend optimization.</li>
+                    <li>Implemented JSON Web Token (JWT) authentication for role-based access control (Admin/Reader) to
+                        secure content updates.</li>
+                    <li>Designed RESTful APIs for article publishing, nested comments, and real-time user notifications
+                        to support scalable user interactions.</li>
+                </ul>
+                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/Mits_Newspaper"
+                        class="repo-link" target="_blank">https://github.com/PAVANI2511/Mits_Newspaper</a></div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Credit Card Fraud Detection <span class="role">| Developer</span></span>
+                    <span class="item-date">Completed 2025</span>
+                </div>
+                <div class="item-tech">Python, Scikit-learn, Pandas, NumPy, Matplotlib</div>
+                <ul class="item-bullets">
+                    <li>Engineered a machine learning pipeline for Credit Card Fraud Detection using Python,
+                        Scikit-learn, and Pandas.</li>
+                    <li>Developed and evaluated a Logistic Regression model for fraud detection on highly imbalanced
+                        transaction data.</li>
+                    <li>Visualized model evaluation metrics (ROC-AUC curve, confusion matrix) utilizing Matplotlib to
+                        facilitate stakeholder presentation.</li>
+                </ul>
+                <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/FraudDetection"
+                        class="repo-link" target="_blank">https://github.com/PAVANI2511/FraudDetection</a></div>
+            </div>
+        </section>
+
+        <!-- Training -->
+        <section>
+            <h2>Training</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Python Employability Enhancement Program</span>
+                    <span class="item-meta">HCLTech GUVI</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Successfully completed an industry-oriented employability enhancement program focused on Python
+                        programming, problem-solving, object-oriented programming, and software development fundamentals
+                        through hands-on coding exercises.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Python Full Stack Development Training</span>
+                    <span class="item-meta">Ethnotech Academy</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Completed comprehensive training in Python Full Stack Development covering HTML5, CSS3,
+                        JavaScript, React.js, Django, REST APIs, MySQL, MongoDB, and full-stack web application
+                        development through practical projects.</li>
                 </ul>
             </div>
         </section>
@@ -444,11 +534,14 @@
         <section>
             <h2>Achievements</h2>
             <ul class="simple-list">
-                <li>Consistently ranked <strong>2nd</strong> in the department from semesters 1-1 to 3-1, and <strong>3rd</strong> in semester 3-2.</li>
+                <li>Consistently ranked <strong>2nd</strong> in the department from semesters 1-1 to 3-1, and
+                    <strong>3rd</strong> in semester 3-2.
+                </li>
                 <li>Selected for the college-level round of the <strong>Smart India Hackathon (SIH)</strong>.</li>
             </ul>
         </section>
     </div>
 
 </body>
+
 </html>
