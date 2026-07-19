@@ -76,32 +76,20 @@
         }
 
         .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 3pt;
             font-size: 10.5pt;
-            /* Body/Contact: 10.5 pt */
             color: #000000;
             font-weight: normal;
             text-align: left;
             margin-top: 3pt;
+            line-height: 1.25;
         }
 
         .contact-row {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
+            margin-bottom: 2pt;
         }
 
-        .contact-row span {
-            display: inline-flex;
-            align-items: center;
-        }
-
-        .contact-row span:not(:first-child)::before {
-            content: "•";
-            margin: 0 10px;
-            color: #000000;
+        .contact-row:last-child {
+            margin-bottom: 0;
         }
 
         .contact-info a {
@@ -113,6 +101,11 @@
 
         .contact-info a:hover {
             color: #0000ee;
+        }
+
+        .separator {
+            color: #000000;
+            margin: 0 6pt;
         }
 
         /* Section Layout */
@@ -267,9 +260,14 @@
 
         /* Print Media Styles (Optimized for PDF Engine and Paper) */
         @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
             @page {
                 size: A4;
-                margin: 0.5in; /* Margins: 0.5" */
+                margin: 0.5in; /* Margins: 0.5" exactly */
             }
 
             body {
@@ -277,7 +275,8 @@
                 color: #000000;
                 padding: 0;
                 margin: 0;
-                line-height: 1.05; /* Slightly compact line spacing in print */
+                line-height: 1.04; /* Slightly reduced to fit the extra heading */
+                font-size: 10.5pt; /* Body: 10.5 pt exactly */
             }
 
             .container {
@@ -289,60 +288,103 @@
 
             header {
                 border-bottom: 1px solid #000000;
-                padding-bottom: 2pt;
-                margin-bottom: 4pt;
+                padding-bottom: 2.5pt;
+                margin-bottom: 5pt;
             }
 
             h1 {
-                margin-bottom: 1pt;
-            }
-
-            .subtitle {
+                font-size: 22pt; /* Name: 22 pt, Bold exactly */
                 margin-bottom: 1.5pt;
             }
 
-            .contact-info {
-                margin-top: 2pt;
-                gap: 2pt;
-            }
-
-            section {
-                margin-bottom: 3.5pt; /* Compact section margins */
-            }
-
-            h2 {
-                margin-top: 3pt;
+            .subtitle {
+                font-size: 11pt; /* Subtitle: 11 pt exactly */
                 margin-bottom: 2pt;
-                padding-bottom: 0.5pt;
             }
 
-            .skills-list li {
+            .contact-info {
+                margin-top: 2.5pt;
+                line-height: 1.1;
+                font-size: 10.5pt; /* Body/Contact: 10.5 pt */
+            }
+
+            .contact-info a {
+                color: #0000ee !important;
+                text-decoration: underline !important;
+                font-size: 10.5pt;
+            }
+
+            .contact-row {
                 margin-bottom: 1pt;
             }
 
+            .separator {
+                margin: 0 5pt;
+            }
+
+            section {
+                margin-bottom: 3.2pt; /* Slightly reduced to fit the extra heading */
+            }
+
+            h2 {
+                font-size: 12pt; /* Headings: 12 pt, Bold exactly */
+                margin-top: 3.5pt;
+                margin-bottom: 2pt;
+                padding-bottom: 0.4pt;
+            }
+
+            .summary-text {
+                font-size: 10.5pt;
+            }
+
+            .skills-list li {
+                font-size: 10.5pt;
+                margin-bottom: 0.7pt;
+            }
+
             .item {
-                margin-bottom: 2.5pt; /* Compressed timeline item spacing */
+                margin-bottom: 2.2pt; /* Optimized item spacing */
                 page-break-inside: avoid;
             }
 
             .item-header {
-                margin-bottom: 0.5pt;
+                margin-bottom: 0.4pt;
+            }
+
+            .item-title {
+                font-size: 10.5pt;
+            }
+
+            .item-meta {
+                font-size: 10.5pt;
+            }
+
+            .item-date {
+                font-size: 10pt;
             }
 
             .item-tech {
-                margin-bottom: 0.5pt;
+                font-size: 9.5pt;
+                margin-bottom: 0.7pt;
             }
 
             .item-bullets li {
-                margin-bottom: 1pt; /* Compact list spacing */
+                font-size: 10.5pt;
+                margin-bottom: 0.7pt;
             }
 
             .simple-list li {
-                margin-bottom: 1pt;
+                font-size: 10.5pt;
+                margin-bottom: 0.7pt;
             }
 
             .repo-link-container {
-                margin-top: 0.5pt;
+                font-size: 9.5pt;
+                margin-top: 0.7pt;
+            }
+
+            .repo-link {
+                font-size: 9.5pt;
             }
         }
     </style>
@@ -357,16 +399,10 @@
             <div class="subtitle">Software Engineer | Python Full Stack Developer | AI & ML Undergraduate</div>
             <div class="contact-info">
                 <div class="contact-row">
-                    <span>Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh</span>
-                    <span>+91 9052983757</span>
-                    <span><a href="mailto:pavanisandra25@gmail.com">pavanisandra25@gmail.com</a></span>
+                    Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh <span class="separator">•</span> +91 9052983757 <span class="separator">•</span> <a href="mailto:pavanisandra25@gmail.com">pavanisandra25@gmail.com</a>
                 </div>
                 <div class="contact-row">
-                    <span><a href="https://pavanisandra.netlify.app/"
-                            target="_blank">pavanisandra.netlify.app</a></span>
-                    <span><a href="https://github.com/PAVANI2511" target="_blank">github.com/PAVANI2511</a></span>
-                    <span><a href="https://www.linkedin.com/in/pavani-sandra-8360522bb"
-                            target="_blank">linkedin.com/in/pavani-sandra-8360522bb</a></span>
+                    <a href="https://pavanisandra.netlify.app/" target="_blank">pavanisandra.netlify.app</a> <span class="separator">•</span> <a href="https://github.com/PAVANI2511" target="_blank">github.com/PAVANI2511</a> <span class="separator">•</span> <a href="https://www.linkedin.com/in/pavani-sandra-8360522bb" target="_blank">linkedin.com/in/pavani-sandra-8360522bb</a>
                 </div>
             </div>
         </header>
@@ -375,7 +411,7 @@
         <section>
             <h2>Professional Summary</h2>
             <p class="summary-text">
-                Detail-oriented Software Engineer and Python Full Stack Developer with hands-on experience building scalable, responsive web applications using React, Django, and modern database systems. Passionate about developing scalable software solutions, artificial intelligence, and machine learning, with strong problem-solving and collaborative development skills.
+                Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB. Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous learning, with a passion for building secure, user-centric software solutions.
             </p>
         </section>
 
@@ -385,7 +421,7 @@
             <ul class="skills-list">
                 <li><strong>Programming Languages:</strong> Python, JavaScript (ES6+), C, SQL</li>
                 <li><strong>Frontend Technologies:</strong> HTML5, CSS3, React.js</li>
-                <li><strong>Backend Technologies:</strong> Django, REST APIs, API Integration</li>
+                <li><strong>Backend Technologies:</strong> Django, REST APIs, REST API Integration</li>
                 <li><strong>Databases:</strong> MySQL, MongoDB</li>
                 <li><strong>Tools & Platforms:</strong> Git, GitHub, Version Control, VS Code, Postman, Linux, Windows
                 </li>
@@ -402,36 +438,28 @@
             <div class="item">
                 <div class="item-header">
                     <span class="item-title">Madanapalle Institute of Technology and Science</span>
-                    <span class="item-meta">B.Tech – CSE (AI & ML)</span>
+                    <span class="item-meta">B.Tech – CSE (AI & ML) &bull; CGPA: 9.27 / 10.0</span>
                     <span class="item-date">2023 – 2027 (Expected)</span>
                 </div>
                 <ul class="item-bullets">
-                    <li>Academic Standing: <strong>CGPA: 9.27 / 10.0</strong></li>
-                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database
-                        Management Systems.</li>
+                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems.</li>
                 </ul>
             </div>
 
             <div class="item">
                 <div class="item-header">
                     <span class="item-title">Narayana Junior College</span>
-                    <span class="item-meta">Intermediate MPC (Maths, Physics, Chemistry)</span>
+                    <span class="item-meta">Intermediate MPC &bull; 97.3%</span>
                     <span class="item-date">2021 – 2023</span>
                 </div>
-                <ul class="item-bullets">
-                    <li>Academic Standing: <strong>Percentile: 97.3%</strong></li>
-                </ul>
             </div>
 
             <div class="item">
                 <div class="item-header">
                     <span class="item-title">Narayana English Medium High School</span>
-                    <span class="item-meta">Secondary School Certificate (SSC)</span>
+                    <span class="item-meta">SSC &bull; 96.5%</span>
                     <span class="item-date">Graduated 2021</span>
                 </div>
-                <ul class="item-bullets">
-                    <li>Academic Standing: <strong>Percentile: 96.5%</strong></li>
-                </ul>
             </div>
         </section>
 
@@ -446,10 +474,8 @@
                     <span class="item-date">June 2025 – July 2025</span>
                 </div>
                 <ul class="item-bullets">
-                    <li>Engineered responsive, pixel-perfect user interfaces using React.js, HTML5, and CSS3, ensuring a
-                        consistent user experience across mobile, tablet, and desktop devices.</li>
-                    <li>Collaborated in a team of 4 developers to build clean, reusable React.js components and
-                        troubleshoot frontend/backend performance issues.</li>
+                    <li>Developed responsive user interfaces using React.js, HTML5, and CSS3 for cross-device compatibility.</li>
+                    <li>Built reusable React.js components and collaborated in an Agile/Scrum team to troubleshoot frontend issues.</li>
                 </ul>
             </div>
 
@@ -460,10 +486,8 @@
                     <span class="item-date">June 2025 – August 2025</span>
                 </div>
                 <ul class="item-bullets">
-                    <li>Developed responsive web applications using HTML5, CSS3, and JavaScript, building interactive
-                        UIs through DOM manipulation and event handling.</li>
-                    <li>Troubleshot frontend issues and performed cross-browser testing to improve application
-                        compatibility and ensure timely project delivery.</li>
+                    <li>Developed responsive web applications using HTML5, CSS3, and JS with DOM manipulation and event handling.</li>
+                    <li>Performed debugging and cross-browser testing to ensure application compatibility.</li>
                 </ul>
             </div>
         </section>
@@ -479,14 +503,9 @@
                 </div>
                 <div class="item-tech">React.js, HTML5, CSS3, Django, REST APIs, Postman</div>
                 <ul class="item-bullets">
-                    <li>Developed responsive and user-friendly frontend interfaces using React.js, HTML5, and CSS3 for
-                        students, faculty, and administrators.</li>
-                    <li>Integrated REST APIs with the frontend to enable real-time notice display and seamless data
-                        communication.</li>
-                    <li>Performed API testing and validation using Postman to verify endpoint functionality and ensure
-                        reliable frontend integration.</li>
-                    <li>Collaborated with the backend by consuming REST APIs and handling API responses to deliver a
-                        smooth user experience.</li>
+                    <li>Developed responsive frontend interfaces using React.js, HTML5, and CSS3.</li>
+                    <li>Integrated REST APIs and performed API testing using Postman.</li>
+                    <li>Consumed REST APIs developed by the backend to enable real-time notice display and seamless frontend integration.</li>
                 </ul>
                 <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/NoticeBoard"
                         class="repo-link" target="_blank">https://github.com/PAVANI2511/NoticeBoard</a></div>
@@ -499,13 +518,9 @@
                 </div>
                 <div class="item-tech">React.js, Django, MongoDB, Python</div>
                 <ul class="item-bullets">
-                    <li>Developed a secure, full-stack digital newspaper web application utilizing React.js, Django, and
-                        MongoDB. Participated in software design, REST API development, code reviews, and
-                        backend optimization.</li>
-                    <li>Implemented JSON Web Token (JWT) authentication for role-based access control (Admin/Reader) to
-                        secure content updates.</li>
-                    <li>Designed RESTful APIs for article publishing, nested comments, and real-time user notifications
-                        to support scalable user interactions.</li>
+                    <li>Developed a full-stack digital newspaper application using React.js, Django, and MongoDB.</li>
+                    <li>Implemented JWT authentication and designed REST APIs for article publishing and user interactions.</li>
+                    <li>Contributed to backend development and scalable application design.</li>
                 </ul>
                 <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/Mits_Newspaper"
                         class="repo-link" target="_blank">https://github.com/PAVANI2511/Mits_Newspaper</a></div>
@@ -518,12 +533,8 @@
                 </div>
                 <div class="item-tech">Python, Scikit-learn, Pandas, NumPy, Matplotlib</div>
                 <ul class="item-bullets">
-                    <li>Engineered a machine learning pipeline for Credit Card Fraud Detection using Python,
-                        Scikit-learn, and Pandas.</li>
-                    <li>Developed and evaluated a Logistic Regression model for fraud detection on highly imbalanced
-                        transaction data.</li>
-                    <li>Visualized model evaluation metrics (ROC-AUC curve, confusion matrix) utilizing Matplotlib to
-                        facilitate stakeholder presentation.</li>
+                    <li>Developed a Logistic Regression model for credit card fraud detection.</li>
+                    <li>Evaluated model performance using ROC-AUC, confusion matrix, and data visualization.</li>
                 </ul>
                 <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/FraudDetection"
                         class="repo-link" target="_blank">https://github.com/PAVANI2511/FraudDetection</a></div>
@@ -531,13 +542,22 @@
         </section>
 
 
+        <!-- Training -->
+        <section>
+            <h2>Training</h2>
+            <ul class="simple-list">
+                <li><strong>Python Employability Enhancement Program</strong> &ndash; HCLTech GUVI</li>
+                <li><strong>Python Full Stack Development Training</strong> &ndash; Ethnotech Academy</li>
+            </ul>
+        </section>
+
         <!-- Certifications -->
         <section>
             <h2>Certifications</h2>
             <ul class="simple-list">
-                <li><strong>Web Development Fundamentals</strong> – Issued by IBM Skills Build</li>
-                <li><strong>Python Zero to Hero</strong> – Issued by GUVI</li>
-                <li><strong>Basic SQL Certificate</strong> – Issued by HackerRank</li>
+                <li><strong>Web Development Fundamentals</strong> &ndash; IBM SkillsBuild</li>
+                <li><strong>Python Zero to Hero</strong> &ndash; GUVI</li>
+                <li><strong>Basic SQL Certificate</strong> &ndash; HackerRank</li>
             </ul>
         </section>
 
@@ -548,7 +568,7 @@
                 <li>Consistently ranked <strong>2nd</strong> in the department from semesters 1-1 to 3-1, and
                     <strong>3rd</strong> in semester 3-2.
                 </li>
-                <li>Selected for the college-level round of the <strong>Smart India Hackathon (SIH)</strong>.</li>
+                <li>Qualified for the college-level round of <strong>Smart India Hackathon (SIH) 2025</strong>.</li>
             </ul>
         </section>
     </div>

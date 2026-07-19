@@ -5,12 +5,12 @@ Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh | +91 9052983757 | pavanisandr
 [Portfolio](https://pavanisandra.netlify.app/) | [GitHub](https://github.com/PAVANI2511) | [LinkedIn](https://www.linkedin.com/in/pavani-sandra-8360522bb)
 
 ## Professional Summary
-Detail-oriented Software Engineer and Python Full Stack Developer with hands-on experience building scalable, responsive web applications using React, Django, and modern database systems. Passionate about developing scalable software solutions, artificial intelligence, and machine learning, with strong problem-solving and collaborative development skills.
+Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB. Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous learning, with a passion for building secure, user-centric software solutions.
 
 ## Technical Skills
 - **Programming Languages**: Python, JavaScript (ES6+), C, SQL
 - **Frontend Technologies**: HTML5, CSS3, React.js
-- **Backend Technologies**: Django, REST APIs, API Integration
+- **Backend Technologies**: Django, REST APIs, REST API Integration
 - **Databases**: MySQL, MongoDB
 - **Tools & Platforms**: Git, GitHub, Version Control, VS Code, Postman, Linux, Windows
 - **Core Concepts**: Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Database Management Systems (DBMS), Operating Systems (OS), Cloud Computing, Software Development Life Cycle (SDLC), Agile Development
@@ -18,62 +18,64 @@ Detail-oriented Software Engineer and Python Full Stack Developer with hands-on 
 ## Education
 
 ### Madanapalle Institute of Technology and Science
-**B.Tech – Computer Science & Engineering (AI & ML)**
-- *2023 – 2027 (Expected)* | **CGPA: 9.27 / 10.0**
+**B.Tech – Computer Science & Engineering (AI & ML) | CGPA: 9.27 / 10.0**
+- *2023 – 2027 (Expected)*
 - Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems.
 
 ### Narayana Junior College
-**Intermediate MPC (Maths, Physics, Chemistry)**
-- *2021 – 2023* | Percentile: 97.3%
+**Intermediate MPC | 97.3%**
+- *2021 – 2023*
 
 ### Narayana English Medium High School
-**Secondary School Certificate (SSC)**
-- *Graduated 2021* | Percentile: 96.5%
+**Secondary School Certificate (SSC) | 96.5%**
+- *Graduated 2021*
 
 ## Work Experience
 
 ### Web Development Intern | ASAR IT Technology Pvt. Ltd
 *June 2025 – July 2025*
-- Engineered responsive, pixel-perfect user interfaces using React.js, HTML5, and CSS3, ensuring a consistent user experience across mobile, tablet, and desktop devices.
-- Collaborated in a team of 4 developers to build clean, reusable React.js components and troubleshoot frontend/backend performance issues.
+- Developed responsive user interfaces using React.js, HTML5, and CSS3 for cross-device compatibility.
+- Built reusable React.js components and collaborated in an Agile/Scrum team to troubleshoot frontend issues.
 
 ### Web Development Intern | Apex Planet Software Pvt. Ltd
 *June 2025 – August 2025*
-- Developed responsive web applications using HTML5, CSS3, and JavaScript, building interactive UIs through DOM manipulation and event handling.
-- Troubleshot frontend issues and performed cross-browser testing to improve application compatibility and ensure timely project delivery.
+- Developed responsive web applications using HTML5, CSS3, and JS with DOM manipulation and event handling.
+- Performed debugging and cross-browser testing to ensure application compatibility.
 
 ## Projects
 
 ### Smart Notice Board | Developer
 *Completed 2025*
 *React.js, HTML5, CSS3, Django, REST APIs, Postman*
-- Developed responsive and user-friendly frontend interfaces using React.js, HTML5, and CSS3 for students, faculty, and administrators.
-- Integrated REST APIs with the frontend to enable real-time notice display and seamless data communication.
-- Performed API testing and validation using Postman to verify endpoint functionality and ensure reliable frontend integration.
-- Collaborated with the backend by consuming REST APIs and handling API responses to deliver a smooth user experience.
+- Developed responsive frontend interfaces using React.js, HTML5, and CSS3.
+- Integrated REST APIs and performed API testing using Postman.
+- Consumed REST APIs developed by the backend to enable real-time notice display and seamless frontend integration.
 - GitHub: [https://github.com/PAVANI2511/NoticeBoard](https://github.com/PAVANI2511/NoticeBoard)
 
 ### MITS Newspaper | Developer
 *Completed 2026*
 *React.js, Django, MongoDB, Python*
-- Developed a secure, full-stack digital newspaper web application utilizing React.js, Django, and MongoDB. Participated in software design, REST API development, code reviews, and backend optimization.
-- Implemented JSON Web Token (JWT) authentication for role-based access control (Admin/Reader) to secure content updates.
-- Designed RESTful APIs for article publishing, nested comments, and real-time user notifications to support scalable user interactions.
+- Developed a full-stack digital newspaper application using React.js, Django, and MongoDB.
+- Implemented JWT authentication and designed REST APIs for article publishing and user interactions.
+- Contributed to backend development and scalable application design.
 - GitHub: [https://github.com/PAVANI2511/Mits_Newspaper](https://github.com/PAVANI2511/Mits_Newspaper)
 
 ### Credit Card Fraud Detection | Developer
 *Completed 2025*
 *Python, Scikit-learn, Pandas, NumPy, Matplotlib*
-- Engineered a machine learning pipeline for Credit Card Fraud Detection using Python, Scikit-learn, and Pandas.
-- Developed and evaluated a Logistic Regression model for fraud detection on highly imbalanced transaction data.
-- Visualized model evaluation metrics (ROC-AUC curve, confusion matrix) utilizing Matplotlib to facilitate stakeholder presentation.
+- Developed a Logistic Regression model for credit card fraud detection.
+- Evaluated model performance using ROC-AUC, confusion matrix, and data visualization.
 - GitHub: [https://github.com/PAVANI2511/FraudDetection](https://github.com/PAVANI2511/FraudDetection)
 
+## Training
+- **Python Employability Enhancement Program** – HCLTech GUVI
+- **Python Full Stack Development Training** – Ethnotech Academy
+
 ## Certifications
-- **Web Development Fundamentals**: Issued by IBM Skills Build.
-- **Python Zero to Hero**: Issued by GUVI.
-- **Basic SQL Certificate**: Issued by HackerRank.
+- **Web Development Fundamentals** – IBM SkillsBuild
+- **Python Zero to Hero** – GUVI
+- **Basic SQL Certificate** – HackerRank
 
 ## Achievements
 - Consistently ranked **2nd** in the department from semesters 1-1 to 3-1, and **3rd** in semester 3-2.
-- Selected for the college-level round of the **Smart India Hackathon (SIH)**.
+- Qualified for the college-level round of **Smart India Hackathon (SIH) 2025**.
