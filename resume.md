@@ -10,23 +10,16 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 ## TECHNICAL SKILLS
 - **Programming Languages**: Python, JavaScript (ES6+), C, SQL
 - **Frontend Technologies**: HTML5, CSS3, React.js
-- **Backend Technologies**: Django, REST APIs, REST API Integration
+- **Backend Technologies**: Django, Django REST Framework (DRF), API Development
 - **Databases**: MySQL, MongoDB
-- **Tools & Platforms**: Git, GitHub, Version Control, VS Code, Postman, Linux, Windows
+- **Tools & Platforms**: Git, GitHub, Jupyter Notebook, VS Code, Postman, Windows
+- **Core Areas**: Artificial Intelligence, Machine Learning, Object Oriented Programming (OOPs), Database Management System (DBMS), Agile Development
 
 ## EDUCATION
 
 ### Madanapalle Institute of Technology and Science
 **B.Tech – Computer Science & Engineering (AI & ML) | CGPA: 9.27 / 10.0**
-- *2023 – 2027 (Expected)*
-
-### Narayana Junior College
-**Intermediate MPC | 97.3%**
-- *2021 – 2023*
-
-### Narayana English Medium High School
-**Secondary School Certificate (SSC) | 96.5%**
-- *Graduated 2021*
+- *2023 – 2027*
 
 ## WORK EXPERIENCE
 
@@ -42,29 +35,29 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 
 ## PROJECTS
 
-### Smart Notice Board | Developer
+### Smart Notice Board | Team Leader & Frontend Developer
 *Completed 2025*
-*React.js, HTML5, CSS3, Django, REST APIs, Postman*
-- Developed responsive frontend interfaces using React.js, HTML5, and CSS3.
-- Integrated REST APIs and performed API testing using Postman.
-- Consumed REST APIs developed by the backend to enable real-time notice display and seamless frontend integration.
+*React.js, HTML5, CSS3, REST APIs, Postman*
+- Led a team in developing a digital notice system, coordinating task distribution and sprint planning.
+- Developed responsive React.js interfaces and integrated REST APIs for real-time notice display.
+- Performed API testing and validation using Postman to ensure accurate data flow and system reliability.
 - GitHub: [https://github.com/PAVANI2511/NoticeBoard](https://github.com/PAVANI2511/NoticeBoard)
 
 ### MITS Newspaper | Developer
 *Completed 2026*
 *React.js, Django, MongoDB, Python*
-- Built a full-stack digital newspaper platform using React.js (frontend) and Django (backend) with MongoDB for scalable data storage.
-- Developed and integrated RESTful APIs for article publishing and content categorization.
-- Implemented role-based access control (RBAC) for Student, Teacher, and Admin roles with a centralized dashboard.
+- Built a full-stack digital newspaper using React.js and Django with MongoDB for scalable data storage.
+- Implemented role-based access control (RBAC) to secure workflows for Students, Teachers, and Admins.
+- Optimized publishing pipelines and content categorization using RESTful APIs.
 - GitHub: [https://github.com/PAVANI2511/Mits_Newspaper](https://github.com/PAVANI2511/Mits_Newspaper)
 
 ### Credit Card Fraud Detection | Developer
 *Completed 2025*
 *Python, Scikit-learn, Pandas, NumPy, Matplotlib*
-- Developed a Logistic Regression model for credit card fraud detection.
-- Evaluated model performance using ROC-AUC, confusion matrix, and data visualization.
+- Constructed a Logistic Regression model to analyze transactions and detect credit card fraud.
+- Evaluated model performance using ROC-AUC metrics and Pandas/Matplotlib data visualizations.
+- Resolved class imbalance issues using Scikit-learn pre-processing pipelines.
 - GitHub: [https://github.com/PAVANI2511/FraudDetection](https://github.com/PAVANI2511/FraudDetection)
-
 ## TRAINING
 - **Python Employability Enhancement Program** – HCLTech GUVI
 - **Python Full Stack Development Training** – Ethnotech Academy
