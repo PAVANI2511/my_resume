@@ -48,7 +48,7 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 *React.js, Django, MongoDB, Python*
 - Built a full-stack digital newspaper using React.js and Django with MongoDB for scalable data storage.
 - Implemented role-based access control (RBAC) to secure workflows for Students, Teachers, and Admins.
-- Optimized publishing pipelines and content categorization using RESTful APIs.
+- Enabled structured content publishing and efficient article management through RESTful APIs.
 - GitHub: [https://github.com/PAVANI2511/Mits_Newspaper](https://github.com/PAVANI2511/Mits_Newspaper)
 
 ### Credit Card Fraud Detection | Developer
@@ -56,7 +56,7 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 *Python, Scikit-learn, Pandas, NumPy, Matplotlib*
 - Constructed a Logistic Regression model to analyze transactions and detect credit card fraud.
 - Evaluated model performance using ROC-AUC metrics and Pandas/Matplotlib data visualizations.
-- Resolved class imbalance issues using Scikit-learn pre-processing pipelines.
+- Improved identification of fraudulent transactions through model analysis and preprocessing techniques.
 - GitHub: [https://github.com/PAVANI2511/FraudDetection](https://github.com/PAVANI2511/FraudDetection)
 ## TRAINING
 - **Python Employability Enhancement Program** – HCLTech GUVI
