@@ -20,22 +20,22 @@
             background-color: #f3f4f6;
             /* Soft light gray for screen contrast */
             color: #000000;
-            line-height: 1.08;
-            /* Line Spacing: 1.08 */
+            line-height: 1.15;
+            /* Line Spacing: 1.15 */
             padding: 20px;
             display: flex;
             justify-content: center;
             align-items: flex-start;
         }
 
-        /* Container Layout representing a physical paper sheet with 0.5 in padding (margins) */
+        /* Container Layout representing a physical paper sheet with 0.75 in padding (margins) */
         .container {
             width: 100%;
             max-width: 210mm;
             /* A4 Paper Width */
             background-color: #ffffff;
-            padding: 0.5in;
-            /* 0.5 inch margins on all sides */
+            padding: 0.5in 0.75in;
+            /* 0.5 inch top/bottom, 0.75 inch left/right margins */
             border: 1px solid #d1d5db;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
         }
@@ -44,12 +44,12 @@
         header {
             border-bottom: 1px solid #000000;
             padding-bottom: 4pt;
-            margin-bottom: 6pt;
+            margin-bottom: 8pt;
         }
 
         h1 {
-            font-size: 22pt;
-            /* Name: 22 pt, Bold */
+            font-size: 18pt;
+            /* Name: 16-18 pt, Bold */
             font-weight: bold;
             text-transform: uppercase;
             color: #000000;
@@ -59,11 +59,11 @@
         }
 
         .subtitle {
-            font-size: 11pt;
-            /* Subtitle */
+            font-size: 12pt;
+            /* Subheadings: 12-13 pt, Bold */
             font-weight: bold;
             color: #000000;
-            margin-bottom: 3pt;
+            margin-bottom: 4pt;
             text-transform: none;
             letter-spacing: normal;
             text-align: left;
@@ -80,8 +80,8 @@
             color: #000000;
             font-weight: normal;
             text-align: left;
-            margin-top: 3pt;
-            line-height: 1.25;
+            margin-top: 4pt;
+            line-height: 1.15;
         }
 
         .contact-row {
@@ -93,14 +93,13 @@
         }
 
         .contact-info a {
-            color: #0000ee;
-            text-decoration: underline;
+            color: #000000;
+            text-decoration: none;
             font-size: 10.5pt;
-            /* Hyperlinks: 10.5 pt */
         }
 
         .contact-info a:hover {
-            color: #0000ee;
+            color: #000000;
         }
 
         .separator {
@@ -111,7 +110,7 @@
         /* Section Layout */
         section {
             margin-bottom: 6pt;
-            /* Standard 6pt spacing after sections */
+            /* Balanced spacing after sections */
         }
 
         section:last-of-type {
@@ -119,27 +118,18 @@
         }
 
         h2 {
-            font-size: 12pt;
-            /* Headings: 12 pt, Bold */
+            font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
+            font-size: 13.5pt;
+            /* Section Headings: 13-14 pt, Bold, ALL CAPS */
             font-weight: bold;
-            color: #1F4E79;
-            /* Dark Navy Blue */
+            color: #000000;
             text-transform: uppercase;
-            border-bottom: 1px solid #1F4E79;
+            border-bottom: 1px solid #000000;
             padding-bottom: 1pt;
-            margin-bottom: 3pt;
-            margin-top: 5pt;
+            margin-bottom: 4pt;
+            margin-top: 4pt;
             letter-spacing: normal;
             text-align: left;
-        }
-
-        /* Professional Summary */
-        .summary-text {
-            font-size: 10.5pt;
-            /* Body: 10.5 pt */
-            color: #000000;
-            text-align: left;
-            margin-bottom: 0;
         }
 
         /* Skill Grid */
@@ -150,7 +140,7 @@
         .skills-list li {
             margin-bottom: 2pt;
             font-size: 10.5pt;
-            /* Body: 10.5 pt */
+            /* Body text: 10.5-11.5 pt */
             color: #000000;
         }
 
@@ -177,28 +167,30 @@
         }
 
         .item-title {
-            font-size: 10.5pt;
-            /* Body: 10.5 pt */
+            font-size: 12pt;
+            /* Subheadings: 12-13 pt, Bold */
             color: #000000;
             font-weight: bold;
+            letter-spacing: -0.15px;
         }
 
         .item-meta {
             font-size: 10.5pt;
-            /* Body: 10.5 pt */
+            /* Body text: 10.5-11.5 pt */
             color: #000000;
-            font-weight: bold;
+            font-weight: normal;
+            letter-spacing: -0.1px;
         }
 
         .item-tech {
-            font-size: 10pt;
+            font-size: 10.5pt;
             color: #000000;
             font-weight: normal;
             margin-bottom: 1pt;
         }
 
         .item-date {
-            font-size: 10pt;
+            font-size: 10.5pt;
             color: #000000;
             font-weight: normal;
             font-style: italic;
@@ -212,7 +204,7 @@
         .item-bullets li {
             margin-bottom: 2pt;
             font-size: 10.5pt;
-            /* Body: 10.5 pt */
+            /* Body text: 10.5-11.5 pt */
             color: #000000;
             text-align: left;
         }
@@ -222,19 +214,19 @@
         }
 
         .repo-link-container {
-            font-size: 10pt;
+            font-size: 10.5pt;
             color: #000000;
             margin-top: 1pt;
         }
 
         .repo-link {
-            font-size: 10pt;
-            color: #0000ee;
-            text-decoration: underline;
+            font-size: 10.5pt;
+            color: #000000;
+            text-decoration: none;
         }
 
         .repo-link:hover {
-            color: #0000ee;
+            color: #000000;
         }
 
         /* Simple Lists for Certifications & Achievements */
@@ -246,7 +238,7 @@
         .simple-list li {
             margin-bottom: 2pt;
             font-size: 10.5pt;
-            /* Body: 10.5 pt */
+            /* Body text: 10.5-11.5 pt */
             color: #000000;
         }
 
@@ -267,7 +259,7 @@
 
             @page {
                 size: A4;
-                margin: 0.5in; /* Margins: 0.5" exactly */
+                margin: 0.42in 0.75in; /* Optimize vertical margin to pull final bullet onto page 1 */
             }
 
             body {
@@ -275,8 +267,8 @@
                 color: #000000;
                 padding: 0;
                 margin: 0;
-                line-height: 1.04; /* Slightly reduced to fit the extra heading */
-                font-size: 10.5pt; /* Body: 10.5 pt exactly */
+                line-height: 1.1; /* Slightly tighter line height to fit GitHub links */
+                font-size: 10pt; /* Professional body font size */
             }
 
             .container {
@@ -288,30 +280,30 @@
 
             header {
                 border-bottom: 1px solid #000000;
-                padding-bottom: 2.5pt;
-                margin-bottom: 5pt;
+                padding-bottom: 2pt;
+                margin-bottom: 4pt;
             }
 
             h1 {
-                font-size: 22pt; /* Name: 22 pt, Bold exactly */
-                margin-bottom: 1.5pt;
+                font-size: 17pt; /* Name: 16-18 pt, Bold */
+                margin-bottom: 1pt;
             }
 
             .subtitle {
-                font-size: 11pt; /* Subtitle: 11 pt exactly */
+                font-size: 11.5pt; /* Subheadings: 11.5-12 pt, Bold */
                 margin-bottom: 2pt;
             }
 
             .contact-info {
-                margin-top: 2.5pt;
+                margin-top: 2pt;
                 line-height: 1.1;
-                font-size: 10.5pt; /* Body/Contact: 10.5 pt */
+                font-size: 10pt;
             }
 
             .contact-info a {
-                color: #0000ee !important;
-                text-decoration: underline !important;
-                font-size: 10.5pt;
+                color: #000000 !important;
+                text-decoration: none !important;
+                font-size: 10pt;
             }
 
             .contact-row {
@@ -319,44 +311,40 @@
             }
 
             .separator {
-                margin: 0 5pt;
+                margin: 0 6pt;
             }
 
             section {
-                margin-bottom: 3.2pt; /* Slightly reduced to fit the extra heading */
+                margin-bottom: 2.5pt; /* Tightened spacing to fit separate GitHub lines */
             }
 
             h2 {
-                font-size: 12pt; /* Headings: 12 pt, Bold exactly */
-                margin-top: 3.5pt;
-                margin-bottom: 2pt;
-                padding-bottom: 0.4pt;
-            }
-
-            .summary-text {
-                font-size: 10.5pt;
+                font-size: 12.5pt; /* Section Headings: 12-13 pt, Bold, ALL CAPS */
+                margin-top: 2.5pt;
+                margin-bottom: 1pt;
+                padding-bottom: 0.5pt;
             }
 
             .skills-list li {
-                font-size: 10.5pt;
-                margin-bottom: 0.7pt;
+                font-size: 10pt;
+                margin-bottom: 0.5pt;
             }
 
             .item {
-                margin-bottom: 2.2pt; /* Optimized item spacing */
+                margin-bottom: 1.5pt;
                 page-break-inside: avoid;
             }
 
             .item-header {
-                margin-bottom: 0.4pt;
+                margin-bottom: 1pt;
             }
 
             .item-title {
-                font-size: 10.5pt;
+                font-size: 11.5pt; /* Subheadings: 11-12 pt, Bold */
             }
 
             .item-meta {
-                font-size: 10.5pt;
+                font-size: 10pt;
             }
 
             .item-date {
@@ -364,27 +352,27 @@
             }
 
             .item-tech {
-                font-size: 9.5pt;
-                margin-bottom: 0.7pt;
+                font-size: 10pt;
+                margin-bottom: 0.5pt;
             }
 
             .item-bullets li {
-                font-size: 10.5pt;
-                margin-bottom: 0.7pt;
+                font-size: 10pt;
+                margin-bottom: 0.2pt;
             }
 
             .simple-list li {
-                font-size: 10.5pt;
-                margin-bottom: 0.7pt;
+                font-size: 10pt;
+                margin-bottom: 0.2pt;
             }
 
             .repo-link-container {
-                font-size: 9.5pt;
-                margin-top: 0.7pt;
+                font-size: 10pt;
+                margin-top: 0.5pt;
             }
 
             .repo-link {
-                font-size: 9.5pt;
+                font-size: 10pt;
             }
         }
     </style>
@@ -409,7 +397,7 @@
 
         <!-- Professional Summary -->
         <section>
-            <h2>Professional Summary</h2>
+            <h2>PROFESSIONAL SUMMARY</h2>
             <p class="summary-text">
                 Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB. Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous learning, with a passion for building secure, user-centric software solutions.
             </p>
@@ -417,47 +405,37 @@
 
         <!-- Technical Skills -->
         <section>
-            <h2>Technical Skills</h2>
+            <h2>TECHNICAL SKILLS</h2>
             <ul class="skills-list">
                 <li><strong>Programming Languages:</strong> Python, JavaScript (ES6+), C, SQL</li>
                 <li><strong>Frontend Technologies:</strong> HTML5, CSS3, React.js</li>
                 <li><strong>Backend Technologies:</strong> Django, REST APIs, REST API Integration</li>
                 <li><strong>Databases:</strong> MySQL, MongoDB</li>
-                <li><strong>Tools & Platforms:</strong> Git, GitHub, Version Control, VS Code, Postman, Linux, Windows
-                </li>
-                <li><strong>Core Concepts:</strong> Data Structures & Algorithms (DSA), Object-Oriented Programming
-                    (OOP), Database Management Systems (DBMS), Operating Systems (OS), Cloud Computing, Software
-                    Development Life Cycle (SDLC), Agile Development</li>
+                <li><strong>Tools & Platforms:</strong> Git, GitHub, Version Control, VS Code, Postman, Linux, Windows</li>
             </ul>
         </section>
 
         <!-- Education -->
         <section>
-            <h2>Education</h2>
+            <h2>EDUCATION</h2>
 
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">Madanapalle Institute of Technology and Science</span>
-                    <span class="item-meta">B.Tech – CSE (AI & ML) &bull; CGPA: 9.27 / 10.0</span>
+                    <span class="item-title">Madanapalle Institute of Technology &amp; Science <span class="item-meta">&bull; B.Tech &ndash; CSE (AI&ML) &bull; CGPA: 9.27</span></span>
                     <span class="item-date">2023 – 2027 (Expected)</span>
                 </div>
-                <ul class="item-bullets">
-                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems.</li>
-                </ul>
             </div>
 
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">Narayana Junior College</span>
-                    <span class="item-meta">Intermediate MPC &bull; 97.3%</span>
+                    <span class="item-title">Narayana Junior College <span class="item-meta">&bull; Intermediate MPC &bull; 97.3%</span></span>
                     <span class="item-date">2021 – 2023</span>
                 </div>
             </div>
 
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">Narayana English Medium High School</span>
-                    <span class="item-meta">SSC &bull; 96.5%</span>
+                    <span class="item-title">Narayana English Medium High School <span class="item-meta">&bull; SSC &bull; 96.5%</span></span>
                     <span class="item-date">Graduated 2021</span>
                 </div>
             </div>
@@ -465,26 +443,26 @@
 
         <!-- Work Experience -->
         <section>
-            <h2>Work Experience</h2>
+            <h2>WORK EXPERIENCE</h2>
 
             <div class="item">
                 <div class="item-header">
                     <span class="item-title">Web Development Intern</span>
-                    <span class="item-meta">ASAR IT Technology Pvt. Ltd</span>
                     <span class="item-date">June 2025 – July 2025</span>
                 </div>
+                <div class="item-meta">ASAR IT Technology Pvt. Ltd</div>
                 <ul class="item-bullets">
                     <li>Developed responsive user interfaces using React.js, HTML5, and CSS3 for cross-device compatibility.</li>
-                    <li>Built reusable React.js components and collaborated in an Agile/Scrum team to troubleshoot frontend issues.</li>
+                    <li>Built reusable React.js components and collaborated in an Agile team to troubleshoot frontend issues.</li>
                 </ul>
             </div>
 
             <div class="item">
                 <div class="item-header">
                     <span class="item-title">Web Development Intern</span>
-                    <span class="item-meta">Apex Planet Software Pvt. Ltd</span>
                     <span class="item-date">June 2025 – August 2025</span>
                 </div>
+                <div class="item-meta">Apex Planet Software Pvt. Ltd</div>
                 <ul class="item-bullets">
                     <li>Developed responsive web applications using HTML5, CSS3, and JS with DOM manipulation and event handling.</li>
                     <li>Performed debugging and cross-browser testing to ensure application compatibility.</li>
@@ -494,7 +472,7 @@
 
         <!-- Projects -->
         <section>
-            <h2>Projects</h2>
+            <h2>PROJECTS</h2>
 
             <div class="item">
                 <div class="item-header">
@@ -508,7 +486,7 @@
                     <li>Consumed REST APIs developed by the backend to enable real-time notice display and seamless frontend integration.</li>
                 </ul>
                 <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/NoticeBoard"
-                        class="repo-link" target="_blank">https://github.com/PAVANI2511/NoticeBoard</a></div>
+                         class="repo-link" target="_blank">https://github.com/PAVANI2511/NoticeBoard</a></div>
             </div>
 
             <div class="item">
@@ -518,12 +496,12 @@
                 </div>
                 <div class="item-tech">React.js, Django, MongoDB, Python</div>
                 <ul class="item-bullets">
-                    <li>Developed a full-stack digital newspaper application using React.js, Django, and MongoDB.</li>
-                    <li>Implemented JWT authentication and designed REST APIs for article publishing and user interactions.</li>
-                    <li>Contributed to backend development and scalable application design.</li>
+                    <li>Built a full-stack digital newspaper platform using React.js (frontend) and Django (backend) with MongoDB for scalable data storage.</li>
+                    <li>Developed and integrated RESTful APIs for article publishing and content categorization.</li>
+                    <li>Implemented role-based access control (RBAC) for Student, Teacher, and Admin roles with a centralized dashboard.</li>
                 </ul>
                 <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/Mits_Newspaper"
-                        class="repo-link" target="_blank">https://github.com/PAVANI2511/Mits_Newspaper</a></div>
+                         class="repo-link" target="_blank">https://github.com/PAVANI2511/Mits_Newspaper</a></div>
             </div>
 
             <div class="item">
@@ -537,23 +515,23 @@
                     <li>Evaluated model performance using ROC-AUC, confusion matrix, and data visualization.</li>
                 </ul>
                 <div class="repo-link-container">GitHub: <a href="https://github.com/PAVANI2511/FraudDetection"
-                        class="repo-link" target="_blank">https://github.com/PAVANI2511/FraudDetection</a></div>
+                         class="repo-link" target="_blank">https://github.com/PAVANI2511/FraudDetection</a></div>
             </div>
         </section>
 
-
         <!-- Training -->
         <section>
-            <h2>Training</h2>
+            <h2>TRAINING</h2>
             <ul class="simple-list">
                 <li><strong>Python Employability Enhancement Program</strong> &ndash; HCLTech GUVI</li>
                 <li><strong>Python Full Stack Development Training</strong> &ndash; Ethnotech Academy</li>
+                <li><strong>Employability Skill Training Program for Soft Skills</strong> &ndash; Tech Mahindra</li>
             </ul>
         </section>
 
         <!-- Certifications -->
         <section>
-            <h2>Certifications</h2>
+            <h2>CERTIFICATIONS</h2>
             <ul class="simple-list">
                 <li><strong>Web Development Fundamentals</strong> &ndash; IBM SkillsBuild</li>
                 <li><strong>Python Zero to Hero</strong> &ndash; GUVI</li>
@@ -563,11 +541,9 @@
 
         <!-- Achievements -->
         <section>
-            <h2>Achievements</h2>
+            <h2>ACHIEVEMENTS</h2>
             <ul class="simple-list">
-                <li>Consistently ranked <strong>2nd</strong> in the department from semesters 1-1 to 3-1, and
-                    <strong>3rd</strong> in semester 3-2.
-                </li>
+                <li>Consistently ranked <strong>2nd</strong> in the department from semesters 1-1 to 3-1, and <strong>3rd</strong> in semester 3-2.</li>
                 <li>Qualified for the college-level round of <strong>Smart India Hackathon (SIH) 2025</strong>.</li>
             </ul>
         </section>
