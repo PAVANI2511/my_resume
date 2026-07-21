@@ -21,6 +21,14 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 **B.Tech – Computer Science & Engineering (AI & ML) | CGPA: 9.27 / 10.0**
 - *2023 – 2027*
 
+### Narayana Junior College
+**Intermediate MPC | 97.3%**
+- *2021 – 2023*
+
+### Narayana English Medium High School
+**Secondary School Certificate (SSC) | 96.5%**
+- *2021*
+
 ## WORK EXPERIENCE
 
 ### Web Development Intern | ASAR IT Technology Pvt. Ltd
@@ -35,14 +43,6 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 
 ## PROJECTS
 
-### Smart Notice Board | Team Leader & Frontend Developer
-*Completed 2025*
-*React.js, HTML5, CSS3, REST APIs, Postman*
-- Led a team in developing a digital notice system, coordinating task distribution and sprint planning.
-- Developed responsive React.js interfaces and integrated REST APIs for real-time notice display.
-- Performed API testing and validation using Postman to ensure accurate data flow and system reliability.
-- GitHub: [https://github.com/PAVANI2511/NoticeBoard](https://github.com/PAVANI2511/NoticeBoard)
-
 ### MITS Newspaper | Developer
 *Completed 2026*
 *React.js, Django, MongoDB, Python*
@@ -50,6 +50,14 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 - Implemented role-based access control (RBAC) to secure workflows for Students, Teachers, and Admins.
 - Enabled structured content publishing and efficient article management through RESTful APIs.
 - GitHub: [https://github.com/PAVANI2511/Mits_Newspaper](https://github.com/PAVANI2511/Mits_Newspaper)
+
+### Smart Notice Board | Team Leader & Frontend Developer
+*Completed 2025*
+*React.js, HTML5, CSS3, REST APIs, Postman*
+- Led a team in developing a digital notice system, coordinating task distribution and sprint planning.
+- Developed responsive React.js interfaces and integrated REST APIs for real-time notice display.
+- Performed API testing and validation using Postman to ensure accurate data flow and system reliability.
+- GitHub: [https://github.com/PAVANI2511/NoticeBoard](https://github.com/PAVANI2511/NoticeBoard)
 
 ### Credit Card Fraud Detection | Developer
 *Completed 2025*
@@ -69,5 +77,5 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 - **Basic SQL Certificate** – HackerRank
 
 ## ACHIEVEMENTS
-- Consistently ranked **2nd** in the department from semesters 1-1 to 3-1, and **3rd** in semester 3-2.
-- Qualified for the college-level round of **Smart India Hackathon (SIH) 2025**.
+- Consistently ranked **2nd** in the department from semesters 1 to 5, and **3rd** in the 6th semester.
+- Led and organized departmental AIMEX symposium events (**AIMEX 2K25 & 2K26**), coordinating event execution for **PaperXpress**.
