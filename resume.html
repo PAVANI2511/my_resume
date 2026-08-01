@@ -20,36 +20,53 @@
             background-color: #f3f4f6;
             /* Soft light gray for screen contrast */
             color: #000000;
+            font-size: 10.5pt;
             line-height: 1.15;
-            /* Line Spacing: 1.15 */
             padding: 20px;
             display: flex;
             justify-content: center;
             align-items: flex-start;
         }
 
-        /* Container Layout representing a physical paper sheet with 0.75 in padding (margins) */
+        /* Container Layout representing a physical paper sheet with A4 dimensions and screen margins */
         .container {
             width: 100%;
             max-width: 210mm;
             /* A4 Paper Width */
             background-color: #ffffff;
-            padding: 0.5in 0.75in;
-            /* 0.5 inch top/bottom, 0.75 inch left/right margins */
+            padding: 0.35in 0.65in;
             border: 1px solid #d1d5db;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
         }
 
         /* Header Styles */
         header {
-            border-bottom: 1px solid #000000;
-            padding-bottom: 4pt;
-            margin-bottom: 8pt;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 0;
+            margin-bottom: 3pt;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        .header-photo {
+            margin-left: 16pt;
+            flex-shrink: 0;
+        }
+
+        .header-photo img {
+            width: 25.5mm;
+            height: 34mm;
+            object-fit: cover;
+            border: 1px solid #000000;
+            display: block;
         }
 
         h1 {
-            font-size: 18pt;
-            /* Name: 16-18 pt, Bold */
+            font-size: 17.5pt;
             font-weight: bold;
             text-transform: uppercase;
             color: #000000;
@@ -59,8 +76,7 @@
         }
 
         .subtitle {
-            font-size: 12pt;
-            /* Subheadings: 12-13 pt, Bold */
+            font-size: 11.5pt;
             font-weight: bold;
             color: #000000;
             margin-bottom: 4pt;
@@ -76,7 +92,11 @@
         }
 
         .contact-info {
-            font-size: 10.5pt;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1.8pt;
+            font-size: 10.3pt;
             color: #000000;
             font-weight: normal;
             text-align: left;
@@ -84,33 +104,27 @@
             line-height: 1.15;
         }
 
-        .contact-row {
-            margin-bottom: 2pt;
-        }
-
-        .contact-row:last-child {
-            margin-bottom: 0;
-        }
-
-        .contact-info a {
+        .contact-item {
             color: #000000;
             text-decoration: none;
-            font-size: 10.5pt;
+            display: inline-flex;
+            align-items: center;
+            white-space: nowrap;
+        }
+
+        .contact-icon {
+            margin-right: 6pt;
+            color: #000000;
+            flex-shrink: 0;
         }
 
         .contact-info a:hover {
             color: #000000;
         }
 
-        .separator {
-            color: #000000;
-            margin: 0 6pt;
-        }
-
         /* Section Layout */
         section {
-            margin-bottom: 6pt;
-            /* Balanced spacing after sections */
+            margin-bottom: 4.5pt;
         }
 
         section:last-of-type {
@@ -119,15 +133,14 @@
 
         h2 {
             font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
-            font-size: 13.5pt;
-            /* Section Headings: 13-14 pt, Bold, ALL CAPS */
+            font-size: 12.5pt;
             font-weight: bold;
             color: #000000;
             text-transform: uppercase;
             border-bottom: 1px solid #000000;
             padding-bottom: 1pt;
-            margin-bottom: 4pt;
-            margin-top: 4pt;
+            margin-bottom: 3pt;
+            margin-top: 3.5pt;
             letter-spacing: normal;
             text-align: left;
         }
@@ -138,9 +151,8 @@
         }
 
         .skills-list li {
-            margin-bottom: 2pt;
-            font-size: 10.5pt;
-            /* Body text: 10.5-11.5 pt */
+            margin-bottom: 1.8pt;
+            font-size: 10.3pt;
             color: #000000;
         }
 
@@ -151,8 +163,7 @@
 
         /* Timeline Items (Experience / Projects / Education / Training) */
         .item {
-            margin-bottom: 4pt;
-            /* Normal item margin */
+            margin-bottom: 3pt;
         }
 
         .item:last-child {
@@ -167,30 +178,28 @@
         }
 
         .item-title {
-            font-size: 12pt;
-            /* Subheadings: 12-13 pt, Bold */
+            font-size: 11.5pt;
             color: #000000;
             font-weight: bold;
             letter-spacing: -0.15px;
         }
 
         .item-meta {
-            font-size: 10.5pt;
-            /* Body text: 10.5-11.5 pt */
+            font-size: 10.3pt;
             color: #000000;
             font-weight: normal;
             letter-spacing: -0.1px;
         }
 
         .item-tech {
-            font-size: 10.5pt;
+            font-size: 10.3pt;
             color: #000000;
             font-weight: normal;
-            margin-bottom: 1pt;
+            margin-bottom: 0.8pt;
         }
 
         .item-date {
-            font-size: 10.5pt;
+            font-size: 10.3pt;
             color: #000000;
             font-weight: normal;
             font-style: italic;
@@ -202,9 +211,8 @@
         }
 
         .item-bullets li {
-            margin-bottom: 2pt;
-            font-size: 10.5pt;
-            /* Body text: 10.5-11.5 pt */
+            margin-bottom: 1.8pt;
+            font-size: 10.3pt;
             color: #000000;
             text-align: left;
         }
@@ -214,13 +222,13 @@
         }
 
         .repo-link-container {
-            font-size: 10.5pt;
+            font-size: 10.3pt;
             color: #000000;
             margin-top: 1pt;
         }
 
         .repo-link {
-            font-size: 10.5pt;
+            font-size: 10.3pt;
             color: #000000;
             text-decoration: none;
         }
@@ -236,9 +244,8 @@
         }
 
         .simple-list li {
-            margin-bottom: 2pt;
-            font-size: 10.5pt;
-            /* Body text: 10.5-11.5 pt */
+            margin-bottom: 1.8pt;
+            font-size: 10.3pt;
             color: #000000;
         }
 
@@ -259,8 +266,7 @@
 
             @page {
                 size: A4;
-                margin: 0.35in 0.75in;
-                /* Optimized standard margins */
+                margin: 0.25in 0.7in;
             }
 
             body {
@@ -268,10 +274,8 @@
                 color: #000000;
                 padding: 0;
                 margin: 0;
-                line-height: 1.1;
-                /* Highly readable line spacing */
-                font-size: 10pt;
-                /* Professional body font size */
+                line-height: 1.08;
+                font-size: 9.9pt;
             }
 
             .container {
@@ -282,63 +286,55 @@
             }
 
             header {
-                border-bottom: 1px solid #000000;
-                padding-bottom: 2pt;
-                margin-bottom: 4pt;
+                padding-bottom: 0;
+                margin-bottom: 3pt;
             }
 
             h1 {
-                font-size: 17pt;
-                /* Name: 16-18 pt, Bold */
+                font-size: 15.5pt;
                 margin-bottom: 1pt;
             }
 
             .subtitle {
-                font-size: 11.5pt;
-                /* Subheadings: 11.5-12 pt, Bold */
+                font-size: 11pt;
                 margin-bottom: 2pt;
             }
 
             .contact-info {
                 margin-top: 2pt;
                 line-height: 1.1;
-                font-size: 10pt;
+                font-size: 9.7pt;
+                gap: 1.8pt;
             }
 
-            .contact-info a {
-                color: #000000 !important;
-                text-decoration: none !important;
-                font-size: 10pt;
+            .contact-item {
+                font-size: 9.7pt;
             }
 
-            .contact-row {
-                margin-bottom: 1pt;
-            }
-
-            .separator {
-                margin: 0 6pt;
+            .contact-icon {
+                margin-right: 4pt;
+                width: 11px;
+                height: 11px;
             }
 
             section {
-                margin-bottom: 2.5pt;
-                /* Clean balanced gaps between sections */
+                margin-bottom: 3.5pt;
             }
 
             h2 {
-                font-size: 12.5pt;
-                /* Section Headings: 12-13 pt, Bold, ALL CAPS */
+                font-size: 12pt;
                 margin-top: 2.5pt;
                 margin-bottom: 1pt;
                 padding-bottom: 0.5pt;
             }
 
             .skills-list li {
-                font-size: 10pt;
+                font-size: 9.7pt;
                 margin-bottom: 0.5pt;
             }
 
             .item {
-                margin-bottom: 2pt;
+                margin-bottom: 1.8pt;
                 page-break-inside: avoid;
             }
 
@@ -347,40 +343,39 @@
             }
 
             .item-title {
-                font-size: 11.5pt;
-                /* Subheadings: 11-12 pt, Bold */
+                font-size: 11pt;
             }
 
             .item-meta {
-                font-size: 10pt;
+                font-size: 9.7pt;
             }
 
             .item-date {
-                font-size: 10pt;
+                font-size: 9.7pt;
             }
 
             .item-tech {
-                font-size: 10pt;
-                margin-bottom: 0.5pt;
+                font-size: 9.7pt;
+                margin-bottom: 0.3pt;
             }
 
             .item-bullets li {
-                font-size: 10pt;
-                margin-bottom: 0.2pt;
+                font-size: 9.7pt;
+                margin-bottom: 0.5pt;
             }
 
             .simple-list li {
-                font-size: 10pt;
-                margin-bottom: 0.2pt;
+                font-size: 9.7pt;
+                margin-bottom: 0.5pt;
             }
 
             .repo-link-container {
-                font-size: 10pt;
+                font-size: 9.7pt;
                 margin-top: 0.5pt;
             }
 
             .repo-link {
-                font-size: 10pt;
+                font-size: 9.7pt;
             }
         }
     </style>
@@ -391,21 +386,66 @@
     <div class="container">
         <!-- Header -->
         <header>
-            <h1>S PAVANI</h1>
-            <div class="subtitle">Software Engineer | Python Full Stack Developer | AI & ML Undergraduate</div>
-            <div class="contact-info">
-                <div class="contact-row">
-                    Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh <span class="separator">•</span> +91 9052983757
-                    <span class="separator">•</span> <a
-                        href="mailto:pavanisandra25@gmail.com">pavanisandra25@gmail.com</a>
+            <div class="header-content">
+                <h1>S PAVANI</h1>
+                <div class="contact-info">
+                    <span class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="contact-icon">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                        +91 9052983757, +91 9492076698
+                    </span>
+                    <a href="mailto:pavanisandra25@gmail.com,23691a3342@mits.ac.in" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="contact-icon">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        pavanisandra25@gmail.com, 23691a3342@mits.ac.in
+                    </a>
+                    <a href="https://www.linkedin.com/in/pavani-sandra-8360522bb" target="_blank" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="contact-icon">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                        linkedin.com/in/pavani-sandra-8360522bb
+                    </a>
+                    <a href="https://github.com/PAVANI2511" target="_blank" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="contact-icon">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                        github.com/PAVANI2511
+                    </a>
+                    <a href="https://pavanisandra.netlify.app/" target="_blank" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="contact-icon">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                            </path>
+                        </svg>
+                        pavanisandra.netlify.app
+                    </a>
                 </div>
-                <div class="contact-row">
-                    <a href="https://pavanisandra.netlify.app/" target="_blank">pavanisandra.netlify.app</a> <span
-                        class="separator">•</span> <a href="https://github.com/PAVANI2511"
-                        target="_blank">github.com/PAVANI2511</a> <span class="separator">•</span> <a
-                        href="https://www.linkedin.com/in/pavani-sandra-8360522bb"
-                        target="_blank">linkedin.com/in/pavani-sandra-8360522bb</a>
-                </div>
+            </div>
+            <div class="header-photo">
+                <img src="profile.png" alt="S PAVANI">
             </div>
         </header>
 
@@ -424,11 +464,11 @@
         <section>
             <h2>TECHNICAL SKILLS</h2>
             <ul class="skills-list">
-                <li><strong>Programming Languages:</strong> Python, JavaScript (ES6+), C, SQL</li>
+                <li><strong>Programming Languages:</strong> Python, SQL, JavaScript (ES6+), C</li>
                 <li><strong>Frontend Technologies:</strong> HTML5, CSS3, React.js</li>
                 <li><strong>Backend Technologies:</strong> Django, Django REST Framework (DRF), API Development</li>
                 <li><strong>Databases:</strong> MySQL, MongoDB</li>
-                <li><strong>Tools & Platforms:</strong> Git, GitHub, Jupyter Notebook, VS Code, Postman, Windows</li>
+                <li><strong>Tools & Platforms:</strong> Git, GitHub, Jupyter Notebook, VS Code, Postman, Google Colab</li>
                 <li><strong>Core Areas:</strong> Artificial Intelligence, Machine Learning, Object Oriented Programming
                     (OOPs), Database Management System (DBMS), Agile Development</li>
             </ul>
@@ -501,7 +541,7 @@
 
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">MITS Newspaper <span class="role">| Developer</span></span>
+                    <span class="item-title">MITS Newspaper <span class="role">| Full Stack Developer</span></span>
                     <span class="item-date">Completed 2026</span>
                 </div>
                 <div class="item-tech">React.js, Django, MongoDB, Python</div>
@@ -519,7 +559,7 @@
 
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">Smart Notice Board <span class="role">| Team Leader &amp; Frontend
+                    <span class="item-title">Smart Notice Board <span class="role">| Team Leader &amp; Full Stack
                             Developer</span></span>
                     <span class="item-date">Completed 2025</span>
                 </div>
@@ -538,7 +578,8 @@
 
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">Credit Card Fraud Detection <span class="role">| Developer</span></span>
+                    <span class="item-title">Credit Card Fraud Detection <span class="role">| Machine Learning
+                            Developer</span></span>
                     <span class="item-date">Completed 2025</span>
                 </div>
                 <div class="item-tech">Python, Scikit-learn, Pandas, NumPy, Matplotlib</div>
@@ -569,8 +610,8 @@
         <section>
             <h2>CERTIFICATIONS</h2>
             <ul class="simple-list">
+                <li><strong>Python Certificate</strong> &ndash; Kaggle</li>
                 <li><strong>Web Development Fundamentals</strong> &ndash; IBM SkillsBuild</li>
-                <li><strong>Python Zero to Hero</strong> &ndash; GUVI</li>
                 <li><strong>Basic SQL Certificate</strong> &ndash; HackerRank</li>
             </ul>
         </section>

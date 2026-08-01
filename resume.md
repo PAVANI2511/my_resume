@@ -1,18 +1,20 @@
 # S PAVANI
-**Software Engineer | Python Full Stack Developer | AI & ML Undergraduate**
 
-Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh | +91 9052983757 | pavanisandra25@gmail.com
-[Portfolio](https://pavanisandra.netlify.app/) | [GitHub](https://github.com/PAVANI2511) | [LinkedIn](https://www.linkedin.com/in/pavani-sandra-8360522bb)
++91 9052983757, +91 9492076698
+pavanisandra25@gmail.com, 23691a3342@mits.ac.in
+[LinkedIn](https://www.linkedin.com/in/pavani-sandra-8360522bb)
+[GitHub](https://github.com/PAVANI2511)
+[Portfolio](https://pavanisandra.netlify.app/)
 
 ## PROFESSIONAL SUMMARY
 Aspiring Software Engineer and Python Full Stack Developer with hands-on experience in designing and developing scalable web applications using Python, React.js, Django, REST APIs, MySQL, and MongoDB. Skilled in problem-solving, analytical thinking, effective communication, teamwork, and continuous learning, with a passion for building secure, user-centric software solutions.
 
 ## TECHNICAL SKILLS
-- **Programming Languages**: Python, JavaScript (ES6+), C, SQL
+- **Programming Languages**: Python, SQL, JavaScript (ES6+), C
 - **Frontend Technologies**: HTML5, CSS3, React.js
 - **Backend Technologies**: Django, Django REST Framework (DRF), API Development
 - **Databases**: MySQL, MongoDB
-- **Tools & Platforms**: Git, GitHub, Jupyter Notebook, VS Code, Postman, Windows
+- **Tools & Platforms**: Git, GitHub, Jupyter Notebook, VS Code, Postman, Google Colab
 - **Core Areas**: Artificial Intelligence, Machine Learning, Object Oriented Programming (OOPs), Database Management System (DBMS), Agile Development
 
 ## EDUCATION
@@ -43,7 +45,7 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 
 ## PROJECTS
 
-### MITS Newspaper | Developer
+### MITS Newspaper | Full Stack Developer
 *Completed 2026*
 *React.js, Django, MongoDB, Python*
 - Built a full-stack digital newspaper using React.js and Django with MongoDB for scalable data storage.
@@ -51,7 +53,7 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 - Enabled structured content publishing and efficient article management through RESTful APIs.
 - GitHub: [https://github.com/PAVANI2511/Mits_Newspaper](https://github.com/PAVANI2511/Mits_Newspaper)
 
-### Smart Notice Board | Team Leader & Frontend Developer
+### Smart Notice Board | Team Leader & Full Stack Developer
 *Completed 2025*
 *React.js, HTML5, CSS3, REST APIs, Postman*
 - Led a team in developing a digital notice system, coordinating task distribution and sprint planning.
@@ -59,7 +61,7 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 - Performed API testing and validation using Postman to ensure accurate data flow and system reliability.
 - GitHub: [https://github.com/PAVANI2511/NoticeBoard](https://github.com/PAVANI2511/NoticeBoard)
 
-### Credit Card Fraud Detection | Developer
+### Credit Card Fraud Detection | Machine Learning Developer
 *Completed 2025*
 *Python, Scikit-learn, Pandas, NumPy, Matplotlib*
 - Constructed a Logistic Regression model to analyze transactions and detect credit card fraud.
@@ -72,8 +74,8 @@ Aspiring Software Engineer and Python Full Stack Developer with hands-on experie
 - **Employability Skill Training Program for Soft Skills** – Tech Mahindra
 
 ## CERTIFICATIONS
+- **Python Certificate** – Kaggle
 - **Web Development Fundamentals** – IBM SkillsBuild
-- **Python Zero to Hero** – GUVI
 - **Basic SQL Certificate** – HackerRank
 
 ## ACHIEVEMENTS
