@@ -1,4 +1,4 @@
-# Pavani S
+# S PAVANI
 **Software Engineer | Python Full Stack Developer | AI & ML Undergraduate**
 
 Vootlavaripalli, Pakala, Tirupati, Andhra Pradesh | +91 9052983757 | pavanisandra25@gmail.com
